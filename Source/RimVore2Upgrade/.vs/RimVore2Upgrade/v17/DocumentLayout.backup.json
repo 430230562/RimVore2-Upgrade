@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\steam\\steamapps\\common\\RimWorld\\Mods\\RimVore2-Upgrade\\Source\\RimVore2Upgrade\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E9BD66DF-3A74-038D-9682-62FA22676868}|RimVore2Upgrade.csproj|d:\\steam\\steamapps\\common\\rimworld\\mods\\rimvore2-upgrade\\source\\rimvore2upgrade\\rimvore2upgrade.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{E9BD66DF-3A74-038D-9682-62FA22676868}|RimVore2Upgrade.csproj|solutionrelative:rimvore2upgrade.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RimVore2Upgrade",
+              "DocumentMoniker": "D:\\steam\\steamapps\\common\\RimWorld\\Mods\\RimVore2-Upgrade\\Source\\RimVore2Upgrade\\RimVore2Upgrade.csproj",
+              "RelativeDocumentMoniker": "RimVore2Upgrade.csproj",
+              "ToolTip": "D:\\steam\\steamapps\\common\\RimWorld\\Mods\\RimVore2-Upgrade\\Source\\RimVore2Upgrade\\RimVore2Upgrade.csproj",
+              "RelativeToolTip": "RimVore2Upgrade.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-30T04:54:53.271Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <RimVore2Upgrade.StatUpgradeDef>
+    <defName>RV2Upgrade_MoveSpeed</defName>
+    <label>movement speed</label>
+    <description>Increases base move speed. Each level: +0.1 cells/s.</description>
+    <stat>MoveSpeed</stat>
+    <valuePerLevel>0.1</valuePerLevel>
+    <upgradePointCostPerLevel>3</upgradePointCostPerLevel>
+    <maxLevel>10</maxLevel>
+  </RimVore2Upgrade.StatUpgradeDef>
+
+  <RimVore2Upgrade.StatUpgradeDef>
+    <defName>RV2Upgrade_MeleeDamage</defName>
+    <label>melee damage</label>
+    <description>Increases melee damage factor. Each level: +5% melee damage.</description>
+    <stat>MeleeDamageFactor</stat>
+    <valuePerLevel>0.05</valuePerLevel>
+    <upgradePointCostPerLevel>4</upgradePointCostPerLevel>
+    <maxLevel>10</maxLevel>
+  </RimVore2Upgrade.StatUpgradeDef>
+
+  <RimVore2Upgrade.StatUpgradeDef>
+    <defName>RV2Upgrade_MeleeHitChance</defName>
+    <label>melee hit chance</label>
+    <description>Improves melee hit chance. Each level: +2%.</description>
+    <stat>MeleeHitChance</stat>
+    <valuePerLevel>0.02</valuePerLevel>
+    <upgradePointCostPerLevel>3</upgradePointCostPerLevel>
+    <maxLevel>8</maxLevel>
+  </RimVore2Upgrade.StatUpgradeDef>
+
+  <RimVore2Upgrade.StatUpgradeDef>
+    <defName>RV2Upgrade_MeleeDodgeChance</defName>
+    <label>melee dodge</label>
+    <description>Improves melee dodge chance. Each level: +2%.</description>
+    <stat>MeleeDodgeChance</stat>
+    <valuePerLevel>0.02</valuePerLevel>
+    <upgradePointCostPerLevel>3</upgradePointCostPerLevel>
+    <maxLevel>8</maxLevel>
+  </RimVore2Upgrade.StatUpgradeDef>
+
+  <RimVore2Upgrade.StatUpgradeDef>
+    <defName>RV2Upgrade_WorkSpeedGlobal</defName>
+    <label>global work speed</label>
+    <description>Increases global work speed. Each level: +3%.</description>
+    <stat>WorkSpeedGlobal</stat>
+    <valuePerLevel>0.03</valuePerLevel>
+    <upgradePointCostPerLevel>4</upgradePointCostPerLevel>
+    <maxLevel>8</maxLevel>
+  </RimVore2Upgrade.StatUpgradeDef>
+
+</Defs>

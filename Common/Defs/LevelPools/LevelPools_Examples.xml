@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    LevelPoolDef
+    poolType: Parallel | Additive | Graded
+    Graded: levels ordered low → high
+    Each level: quirk, upgradePointCost, potentialPointCost
+  -->
+
+  <!-- Graded: weakest → strongest digestion -->
+  <RimVore2Upgrade.LevelPoolDef>
+    <defName>RV2Upgrade_DigestionStrength</defName>
+    <label>digestion strength</label>
+    <description>Graded pool for digestion strength quirks. Upgrade costs the target level; downgrade costs 1 upgrade point.</description>
+    <poolType>Graded</poolType>
+    <levels>
+      <li>
+        <quirk>DigestionStrength_VeryBad</quirk>
+        <upgradePointCost>0</upgradePointCost>
+        <potentialPointCost>0</potentialPointCost>
+      </li>
+      <li>
+        <quirk>DigestionStrength_Bad</quirk>
+        <upgradePointCost>2</upgradePointCost>
+        <potentialPointCost>0</potentialPointCost>
+      </li>
+      <li>
+        <quirk>DigestionStrength_Normal</quirk>
+        <upgradePointCost>3</upgradePointCost>
+        <potentialPointCost>0</potentialPointCost>
+      </li>
+      <li>
+        <quirk>DigestionStrength_Good</quirk>
+        <upgradePointCost>4</upgradePointCost>
+        <potentialPointCost>1</potentialPointCost>
+      </li>
+      <li>
+        <quirk>DigestionStrength_VeryGood</quirk>
+        <upgradePointCost>5</upgradePointCost>
+        <potentialPointCost>1</potentialPointCost>
+      </li>
+      <li>
+        <quirk>DigestionStrength_Godlike</quirk>
+        <upgradePointCost>8</upgradePointCost>
+        <potentialPointCost>2</potentialPointCost>
+      </li>
+    </levels>
+  </RimVore2Upgrade.LevelPoolDef>
+
+  <!-- Parallel: switch freely among these animal-diet attitudes -->
+  <RimVore2Upgrade.LevelPoolDef>
+    <defName>RV2Upgrade_DietAnimalsAttitude</defName>
+    <label>animal prey attitude</label>
+    <description>Parallel pool. Switch to any rank; cost is always the target level's cost.</description>
+    <poolType>Parallel</poolType>
+    <levels>
+      <li>
+        <quirk>DietaryPreference_Predator_Animals_Obsessed</quirk>
+        <upgradePointCost>3</upgradePointCost>
+        <potentialPointCost>0</potentialPointCost>
+      </li>
+      <li>
+        <quirk>DietaryPreference_Predator_Animals_Likes</quirk>
+        <upgradePointCost>2</upgradePointCost>
+        <potentialPointCost>0</potentialPointCost>
+      </li>
+      <li>
+        <quirk>DietaryPreference_Predator_Animals_Neutral</quirk>
+        <upgradePointCost>1</upgradePointCost>
+        <potentialPointCost>0</potentialPointCost>
+      </li>
+      <li>
+        <quirk>DietaryPreference_Predator_Animals_Dislikes</quirk>
+        <upgradePointCost>2</upgradePointCost>
+        <potentialPointCost>0</potentialPointCost>
+      </li>
+      <li>
+        <quirk>DietaryPreference_Predator_Animals_Refuses</quirk>
+        <upgradePointCost>2</upgradePointCost>
+        <potentialPointCost>0</potentialPointCost>
+      </li>
+    </levels>
+  </RimVore2Upgrade.LevelPoolDef>
+
+  <!-- Additive: stack goal enablers (potential-priced, same idea as Unlock window) -->
+  <RimVore2Upgrade.LevelPoolDef>
+    <defName>RV2Upgrade_GoalEnablers</defName>
+    <label>goal enablers</label>
+    <description>Additive pool. Add any missing goal enabler; remove costs 1 upgrade point.</description>
+    <poolType>Additive</poolType>
+    <levels>
+      <li>
+        <quirk>Enablers_Core_Goal_Digest</quirk>
+        <upgradePointCost>0</upgradePointCost>
+        <potentialPointCost>2</potentialPointCost>
+      </li>
+      <li>
+        <quirk>Enablers_Core_Goal_Heal</quirk>
+        <upgradePointCost>0</upgradePointCost>
+        <potentialPointCost>2</potentialPointCost>
+      </li>
+      <li>
+        <quirk>Enablers_Core_Goal_TempEndo</quirk>
+        <upgradePointCost>0</upgradePointCost>
+        <potentialPointCost>2</potentialPointCost>
+      </li>
+      <li>
+        <quirk>Enablers_Core_Goal_Longendo</quirk>
+        <upgradePointCost>0</upgradePointCost>
+        <potentialPointCost>2</potentialPointCost>
+      </li>
+      <li>
+        <quirk>Enablers_Core_Goal_Reform</quirk>
+        <upgradePointCost>1</upgradePointCost>
+        <potentialPointCost>2</potentialPointCost>
+      </li>
+    </levels>
+  </RimVore2Upgrade.LevelPoolDef>
+
+</Defs>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <RV2Upgrade_SettingsCategory>RimVore-2 Upgrade</RV2Upgrade_SettingsCategory>
+  <RV2Upgrade_UpgradePointMultiplier>Upgrade point multiplier</RV2Upgrade_UpgradePointMultiplier>
+  <RV2Upgrade_HumanoidMultiplier>Humanoid multiplier</RV2Upgrade_HumanoidMultiplier>
+  <RV2Upgrade_PotentialMultiplier>Potential multiplier</RV2Upgrade_PotentialMultiplier>
+  <RV2Upgrade_PotentialUnlockCost>Potential cost to unlock one path/goal enabler</RV2Upgrade_PotentialUnlockCost>
+  <RV2Upgrade_ExtraHumanoidRaces>Extra humanoid race defNames</RV2Upgrade_ExtraHumanoidRaces>
+  <RV2Upgrade_ExtraHumanoidRacesHint>Comma-separated list of ThingDef defNames treated as humanoid (e.g. animal races from other mods).</RV2Upgrade_ExtraHumanoidRacesHint>
+  <RV2Upgrade_ApplyRaceList>Apply race list</RV2Upgrade_ApplyRaceList>
+  <RV2Upgrade_FormulaHelp>Non-humanoid: BodySize × UpgradeMultiplier\nHumanoid: BodySize × UpgradeMultiplier × HumanoidMultiplier, + PotentialMultiplier potential\nOnly fatal goals (excluding Reform) grant points.\nSpend potential to unlock enablers, or spend points in LevelPools (XML-defined).</RV2Upgrade_FormulaHelp>
+  <RV2Upgrade_GainedPoints>{0} gained {1} upgrade points ({2} potential) from fatal vore.</RV2Upgrade_GainedPoints>
+  <RV2Upgrade_CardLine>Upgrade: {0}  |  Potential: {1}</RV2Upgrade_CardLine>
+  <RV2Upgrade_InspectLine>Upgrade points: {0}  |  Potential: {1}</RV2Upgrade_InspectLine>
+  <RV2Upgrade_OpenUnlock>Unlock…</RV2Upgrade_OpenUnlock>
+  <RV2Upgrade_OpenLevels>Levels…</RV2Upgrade_OpenLevels>
+  <RV2Upgrade_UnlockWindowTitle>Unlock paths / goals — {0}</RV2Upgrade_UnlockWindowTitle>
+  <RV2Upgrade_UnlockWindowInfo>Potential: {0}   |   Cost per unlock: {1}</RV2Upgrade_UnlockWindowInfo>
+  <RV2Upgrade_UnlockButton>Unlock ({0})</RV2Upgrade_UnlockButton>
+  <RV2Upgrade_NoMissingEnablers>This pawn already has every available path/goal enabler.</RV2Upgrade_NoMissingEnablers>
+  <RV2Upgrade_AlreadyHasEnabler>Already has: {0}</RV2Upgrade_AlreadyHasEnabler>
+  <RV2Upgrade_NotEnoughPotential>Not enough potential ({0} / {1}).</RV2Upgrade_NotEnoughPotential>
+  <RV2Upgrade_NoQuirkManager>No quirk manager on this pawn.</RV2Upgrade_NoQuirkManager>
+  <RV2Upgrade_NoData>Could not access upgrade data.</RV2Upgrade_NoData>
+  <RV2Upgrade_Unlocked>{0} unlocked {1} (−{2} potential).</RV2Upgrade_Unlocked>
+
+  <!-- Level pools -->
+  <RV2Upgrade_LevelWindowTitle>Level pools — {0}</RV2Upgrade_LevelWindowTitle>
+  <RV2Upgrade_NoLevelPools>No LevelPoolDefs loaded. Add XML under Defs/LevelPools.</RV2Upgrade_NoLevelPools>
+  <RV2Upgrade_LevelPoolType>Pool type: {0}</RV2Upgrade_LevelPoolType>
+  <RV2Upgrade_PoolParallel>Parallel (any → any)</RV2Upgrade_PoolParallel>
+  <RV2Upgrade_PoolAdditive>Additive (stack)</RV2Upgrade_PoolAdditive>
+  <RV2Upgrade_PoolGraded>Graded (adjacent only)</RV2Upgrade_PoolGraded>
+  <RV2Upgrade_LevelOwned>[owned]</RV2Upgrade_LevelOwned>
+  <RV2Upgrade_LevelCurrent>Current</RV2Upgrade_LevelCurrent>
+  <RV2Upgrade_LevelCost>Cost: {0} UP / {1} Pot</RV2Upgrade_LevelCost>
+  <RV2Upgrade_LevelAdd>Add</RV2Upgrade_LevelAdd>
+  <RV2Upgrade_LevelRemove>Remove</RV2Upgrade_LevelRemove>
+  <RV2Upgrade_LevelSwitch>Switch</RV2Upgrade_LevelSwitch>
+  <RV2Upgrade_LevelUpgrade>Upgrade</RV2Upgrade_LevelUpgrade>
+  <RV2Upgrade_LevelDowngrade>Downgrade</RV2Upgrade_LevelDowngrade>
+  <RV2Upgrade_LevelAlreadyActive>Already active: {0}</RV2Upgrade_LevelAlreadyActive>
+  <RV2Upgrade_LevelNotOwned>Not owned: {0}</RV2Upgrade_LevelNotOwned>
+  <RV2Upgrade_LevelGradedMustStartLowest>With no rank, only the lowest level can be taken first.</RV2Upgrade_LevelGradedMustStartLowest>
+  <RV2Upgrade_LevelGradedAdjacentOnly>Graded pools only allow moving to an adjacent level.</RV2Upgrade_LevelGradedAdjacentOnly>
+  <RV2Upgrade_LevelNotEnough>Not enough points (have {0} UP / {1} Pot, need {2} UP / {3} Pot).</RV2Upgrade_LevelNotEnough>
+  <RV2Upgrade_LevelChanged>{0} set {1} → {2} (−{3} UP, −{4} Pot).</RV2Upgrade_LevelChanged>
+  <RV2Upgrade_LevelRemoved>{0} removed {1} (−{2} UP).</RV2Upgrade_LevelRemoved>
+
+  <RV2Upgrade_OpenStats>Stats…</RV2Upgrade_OpenStats>
+  <RV2Upgrade_StatWindowTitle>Stat upgrades — {0}</RV2Upgrade_StatWindowTitle>
+  <RV2Upgrade_NoStatUpgrades>No StatUpgradeDefs loaded. Add XML under Defs/StatUpgrades.</RV2Upgrade_NoStatUpgrades>
+  <RV2Upgrade_StatRowInfo>Per level: {0}  |  Cost: {1} UP / {2} Pot  |  Total now: {3}</RV2Upgrade_StatRowInfo>
+  <RV2Upgrade_StatBuy>Buy</RV2Upgrade_StatBuy>
+  <RV2Upgrade_StatSell>Sell</RV2Upgrade_StatSell>
+  <RV2Upgrade_StatMaxLevel>{0} is already at max level ({1}).</RV2Upgrade_StatMaxLevel>
+  <RV2Upgrade_StatNoLevels>No levels in {0} to remove.</RV2Upgrade_StatNoLevels>
+  <RV2Upgrade_StatPurchased>{0} raised {1} to level {2} (−{3} UP, −{4} Pot).</RV2Upgrade_StatPurchased>
+
+
+  <RV2Upgrade_ImpactBlock>Impact mitigation  Lv {0}/{1}
+Factor: {2}% × (prey size sum / pred size)
+Prey size sum: {3}  |  Pred size: {4}  |  Live offset: {5}</RV2Upgrade_ImpactBlock>
+  <RV2Upgrade_ImpactMax>Impact mitigation is already at max level.</RV2Upgrade_ImpactMax>
+  <RV2Upgrade_ImpactPurchased>{0} raised impact mitigation to level {1} ({2}% ratio factor, −{3} potential).</RV2Upgrade_ImpactPurchased>
+  <RV2Upgrade_ImpactTip>Impact mitigation Lv {0} ({1}% × size ratio): IncomingDamageFactor {2}</RV2Upgrade_ImpactTip>
+
+</LanguageData>

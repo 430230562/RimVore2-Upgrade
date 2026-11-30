@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RimVore-2 Upgrade</name>
+  <author>Grok</author>
+  <packageId>Grok.RimVore2.Upgrade</packageId>
+  <modVersion IgnoreIfNoMatchingField="True">0.6.1</modVersion>
+  <supportedVersions>
+    <li>1.5</li>
+    <li>1.6</li>
+  </supportedVersions>
+  <description>Core progression for RimVore-2: predators gain Upgrade Points (and Potential for humanoids) when completing fatal vore goals (excluding Reform).
+
+Gain formula:
+- Animal / Mechanoid / Entity: BodySize × UpgradePointMultiplier
+- Humanoid: BodySize × UpgradePointMultiplier × HumanoidMultiplier, plus PotentialMultiplier Potential
+
+Multipliers adjustable in mod settings (sliders).
+Humanoid list is extensible (Humanlike races + optional extra race defNames).</description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Nabber.RimVore2</packageId>
+      <displayName>RimVore-2</displayName>
+      <downloadUrl>https://gitlab.com/Nabber/rimvore-2.git</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Nabber.RimVore2</li>
+  </loadAfter>
+</ModMetaData>
