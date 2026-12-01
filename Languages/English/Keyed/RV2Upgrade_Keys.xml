@@ -65,4 +65,7 @@ Prey size sum: {3}  |  Pred size: {4}  |  Live offset: {5}</RV2Upgrade_ImpactBlo
   <RV2Upgrade_ImpactPurchased>{0} raised impact mitigation to level {1} ({2}% ratio factor, −{3} potential).</RV2Upgrade_ImpactPurchased>
   <RV2Upgrade_ImpactTip>Impact mitigation Lv {0} ({1}% × size ratio): IncomingDamageFactor {2}</RV2Upgrade_ImpactTip>
 
+  <RV2Upgrade_NotPathGoalEnabler>Only path/goal enablers can be unlocked here.</RV2Upgrade_NotPathGoalEnabler>
+  <RV2Upgrade_SectionSpecialty>Specialty (potential)</RV2Upgrade_SectionSpecialty>
+  <RV2Upgrade_SectionUpgrade>Upgrades (upgrade points)</RV2Upgrade_SectionUpgrade>
 </LanguageData>

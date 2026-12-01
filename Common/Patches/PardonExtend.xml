@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+    <Operation Class="PatchOperationConditional">
+        <xpath>/Defs/RimVore2.QuirkDef[defName="StruggleStrength_Prey_VeryBad"]</xpath>
+        <match Class="PatchOperationSequence">
+            <operations>
+
+                <!-- 插入 VeryBad 到 Bad 前，避免重复插入 -->
+                <li Class="PatchOperationConditional">
+                    <xpath>/Defs/RimVore2Upgrade.LevelPoolDef[defName="RV2Upgrade_StruggleStrength_Prey"]/levels/li[quirk="StruggleStrength_Prey_VeryBad"]</xpath>
+                    <nomatch Class="PatchOperationInsert">
+                        <xpath>/Defs/RimVore2Upgrade.LevelPoolDef[defName="RV2Upgrade_StruggleStrength_Prey"]/levels/li[quirk="StruggleStrength_Prey_Bad"]</xpath>
+                        <value>
+                            <li>
+                                <quirk>StruggleStrength_Prey_VeryBad</quirk>
+                                <upgradePointCost>0</upgradePointCost>
+                                <potentialPointCost>0</potentialPointCost>
+                            </li>
+                        </value>
+                        <order>Before</order>
+                    </nomatch>
+                </li>
+
+                <!-- 插入 VeryGood 到 Good 后，避免重复插入 -->
+                <li Class="PatchOperationConditional">
+                    <xpath>/Defs/RimVore2Upgrade.LevelPoolDef[defName="RV2Upgrade_StruggleStrength_Prey"]/levels/li[quirk="StruggleStrength_Prey_VeryGood"]</xpath>
+                    <nomatch Class="PatchOperationInsert">
+                        <xpath>/Defs/RimVore2Upgrade.LevelPoolDef[defName="RV2Upgrade_StruggleStrength_Prey"]/levels/li[quirk="StruggleStrength_Prey_Good"]</xpath>
+                        <value>
+                            <li>
+                                <quirk>StruggleStrength_Prey_VeryGood</quirk>
+                                <upgradePointCost>5</upgradePointCost>
+                                <potentialPointCost>1</potentialPointCost>
+                            </li>
+                        </value>
+                        <order>After</order>
+                    </nomatch>
+                </li>
+
+                <!-- 重排原有三级成本 -->
+                <li Class="PatchOperationReplace">
+                    <xpath>/Defs/RimVore2Upgrade.LevelPoolDef[defName="RV2Upgrade_StruggleStrength_Prey"]/levels/li[quirk="StruggleStrength_Prey_Bad"]/upgradePointCost</xpath>
+                    <value><upgradePointCost>2</upgradePointCost></value>
+                </li>
+                <li Class="PatchOperationReplace">
+                    <xpath>/Defs/RimVore2Upgrade.LevelPoolDef[defName="RV2Upgrade_StruggleStrength_Prey"]/levels/li[quirk="StruggleStrength_Prey_Normal"]/upgradePointCost</xpath>
+                    <value><upgradePointCost>3</upgradePointCost></value>
+                </li>
+                <li Class="PatchOperationReplace">
+                    <xpath>/Defs/RimVore2Upgrade.LevelPoolDef[defName="RV2Upgrade_StruggleStrength_Prey"]/levels/li[quirk="StruggleStrength_Prey_Good"]/upgradePointCost</xpath>
+                    <value><upgradePointCost>4</upgradePointCost></value>
+                </li>
+                <li Class="PatchOperationReplace">
+                    <xpath>/Defs/RimVore2Upgrade.LevelPoolDef[defName="RV2Upgrade_StruggleStrength_Prey"]/levels/li[quirk="StruggleStrength_Prey_Good"]/potentialPointCost</xpath>
+                    <value><potentialPointCost>1</potentialPointCost></value>
+                </li>
+
+            </operations>
+        </match>
+    </Operation>
+    
+     <Operation Class="PatchOperationConditional">
+        <xpath>/Defs/RimVore2.QuirkDef[defName="StruggleStrength_Predator_VeryBad"]</xpath>
+        <match Class="PatchOperationSequence">
+            <operations>
+
+                <!-- 插入 VeryBad 到 Bad 前，避免重复插入 -->
+                <li Class="PatchOperationConditional">
+                    <xpath>/Defs/RimVore2Upgrade.LevelPoolDef[defName="RV2Upgrade_StruggleStrength_Predator"]/levels/li[quirk="StruggleStrength_Predator_VeryBad"]</xpath>
+                    <nomatch Class="PatchOperationInsert">
+                        <xpath>/Defs/RimVore2Upgrade.LevelPoolDef[defName="RV2Upgrade_StruggleStrength_Predator"]/levels/li[quirk="StruggleStrength_Predator_Bad"]</xpath>
+                        <value>
+                            <li>
+                                <quirk>StruggleStrength_Predator_VeryBad</quirk>
+                                <upgradePointCost>0</upgradePointCost>
+                                <potentialPointCost>0</potentialPointCost>
+                            </li>
+                        </value>
+                        <order>Before</order>
+                    </nomatch>
+                </li>
+
+                <!-- 插入 VeryGood 到 Good 后，避免重复插入 -->
+                <li Class="PatchOperationConditional">
+                    <xpath>/Defs/RimVore2Upgrade.LevelPoolDef[defName="RV2Upgrade_StruggleStrength_Predator"]/levels/li[quirk="StruggleStrength_Predator_VeryGood"]</xpath>
+                    <nomatch Class="PatchOperationInsert">
+                        <xpath>/Defs/RimVore2Upgrade.LevelPoolDef[defName="RV2Upgrade_StruggleStrength_Predator"]/levels/li[quirk="StruggleStrength_Predator_Good"]</xpath>
+                        <value>
+                            <li>
+                                <quirk>StruggleStrength_Predator_VeryGood</quirk>
+                                <upgradePointCost>5</upgradePointCost>
+                                <potentialPointCost>1</potentialPointCost>
+                            </li>
+                        </value>
+                        <order>After</order>
+                    </nomatch>
+                </li>
+
+                <!-- 重排原有三级成本 -->
+                <li Class="PatchOperationReplace">
+                    <xpath>/Defs/RimVore2Upgrade.LevelPoolDef[defName="RV2Upgrade_StruggleStrength_Predator"]/levels/li[quirk="StruggleStrength_Predator_Bad"]/upgradePointCost</xpath>
+                    <value><upgradePointCost>2</upgradePointCost></value>
+                </li>
+                <li Class="PatchOperationReplace">
+                    <xpath>/Defs/RimVore2Upgrade.LevelPoolDef[defName="RV2Upgrade_StruggleStrength_Predator"]/levels/li[quirk="StruggleStrength_Predator_Normal"]/upgradePointCost</xpath>
+                    <value><upgradePointCost>3</upgradePointCost></value>
+                </li>
+                <li Class="PatchOperationReplace">
+                    <xpath>/Defs/RimVore2Upgrade.LevelPoolDef[defName="RV2Upgrade_StruggleStrength_Predator"]/levels/li[quirk="StruggleStrength_Predator_Good"]/upgradePointCost</xpath>
+                    <value><upgradePointCost>4</upgradePointCost></value>
+                </li>
+                <li Class="PatchOperationReplace">
+                    <xpath>/Defs/RimVore2Upgrade.LevelPoolDef[defName="RV2Upgrade_StruggleStrength_Predator"]/levels/li[quirk="StruggleStrength_Predator_Good"]/potentialPointCost</xpath>
+                    <value><potentialPointCost>1</potentialPointCost></value>
+                </li>
+
+            </operations>
+        </match>
+    </Operation>
+    
+    <Operation Class="PatchOperationConditional">
+        <xpath>/Defs/RimVore2.QuirkDef[defName="InternalTemperature_Scorching"]</xpath>
+        <match Class="PatchOperationConditional">
+            <xpath>/Defs/RimVore2Upgrade.LevelPoolDef[defName="RV2Upgrade_InternalTemperature"]/levels/li[quirk="InternalTemperature_Scorching"]</xpath>
+            <nomatch Class="PatchOperationInsert">
+                <xpath>/Defs/RimVore2Upgrade.LevelPoolDef[defName="RV2Upgrade_InternalTemperature"]/levels/li[quirk="InternalTemperature_Hot"]</xpath>
+                <value>
+                    <li>
+                        <quirk>InternalTemperature_Scorching</quirk>
+                        <upgradePointCost>5</upgradePointCost>
+                        <potentialPointCost>2</potentialPointCost>
+                    </li>
+                </value>
+                <order>Before</order>
+            </nomatch>
+        </match>
+    </Operation>
+
+    <Operation Class="PatchOperationConditional">
+        <xpath>/Defs/RimVore2.QuirkDef[defName="InternalTemperature_AbsoluteZero"]</xpath>
+        <match Class="PatchOperationConditional">
+            <xpath>/Defs/RimVore2Upgrade.LevelPoolDef[defName="RV2Upgrade_InternalTemperature"]/levels/li[quirk="InternalTemperature_AbsoluteZero"]</xpath>
+            <nomatch Class="PatchOperationInsert">
+                <xpath>/Defs/RimVore2Upgrade.LevelPoolDef[defName="RV2Upgrade_InternalTemperature"]/levels/li[quirk="InternalTemperature_Freezing"]</xpath>
+                <value>
+                    <li>
+                        <quirk>InternalTemperature_AbsoluteZero</quirk>
+                        <upgradePointCost>5</upgradePointCost>
+                        <potentialPointCost>2</potentialPointCost>
+                    </li>
+                </value>
+                <order>After</order>
+            </nomatch>
+        </match>
+    </Operation>
+
+    <!-- ===== WarmupSpeed：仅当 Pardon.PRV2E 的 QuirkDef 存在时才添加 LevelPoolDef ===== -->
+    <Operation Class="PatchOperationConditional">
+        <xpath>/Defs/RimVore2.QuirkDef[defName="WarmupSpeed_Normal"]</xpath>
+        <match Class="PatchOperationConditional">
+            <!-- 防止重复添加 -->
+            <xpath>/Defs/RimVore2Upgrade.LevelPoolDef[defName="RV2Upgrade_WarmupSpeed"]</xpath>
+            <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs</xpath>
+                <value>
+                    <RimVore2Upgrade.LevelPoolDef>
+                        <defName>RV2Upgrade_WarmupSpeed</defName>
+                        <label>warmup speed</label>
+                        <description>Graded pool for warmup speed quirks. Upgrade costs the target level; downgrade costs 1 upgrade point.</description>
+                        <poolType>Graded</poolType>
+                        <levels>
+                            <li>
+                                <quirk>WarmupSpeed_VerySlow</quirk>
+                                <upgradePointCost>0</upgradePointCost>
+                                <potentialPointCost>0</potentialPointCost>
+                            </li>
+                            <li>
+                                <quirk>WarmupSpeed_Slow</quirk>
+                                <upgradePointCost>2</upgradePointCost>
+                                <potentialPointCost>0</potentialPointCost>
+                            </li>
+                            <li>
+                                <quirk>WarmupSpeed_Normal</quirk>
+                                <upgradePointCost>3</upgradePointCost>
+                                <potentialPointCost>0</potentialPointCost>
+                            </li>
+                            <li>
+                                <quirk>WarmupSpeed_Fast</quirk>
+                                <upgradePointCost>4</upgradePointCost>
+                                <potentialPointCost>1</potentialPointCost>
+                            </li>
+                            <li>
+                                <quirk>WarmupSpeed_VeryFast</quirk>
+                                <upgradePointCost>5</upgradePointCost>
+                                <potentialPointCost>1</potentialPointCost>
+                            </li>
+                            <li>
+                                <quirk>Cheat_SkipWarmup</quirk>
+                                <upgradePointCost>0</upgradePointCost>
+                                <potentialPointCost>10</potentialPointCost>
+                            </li>
+                        </levels>
+                    </RimVore2Upgrade.LevelPoolDef>
+                </value>
+            </nomatch>
+        </match>
+    </Operation>
+
+    <!-- ===== AbsorptionSpeed：仅当 Pardon.PRV2E 的 QuirkDef 存在时才添加 LevelPoolDef ===== -->
+    <Operation Class="PatchOperationConditional">
+        <xpath>/Defs/RimVore2.QuirkDef[defName="AbsorptionSpeed_Normal"]</xpath>
+        <match Class="PatchOperationConditional">
+            <xpath>/Defs/RimVore2Upgrade.LevelPoolDef[defName="RV2Upgrade_AbsorptionSpeed"]</xpath>
+            <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs</xpath>
+                <value>
+                    <RimVore2Upgrade.LevelPoolDef>
+                        <defName>RV2Upgrade_AbsorptionSpeed</defName>
+                        <label>absorption speed</label>
+                        <description>Graded pool for absorption speed quirks. Upgrade costs the target level; downgrade costs 1 upgrade point.</description>
+                        <poolType>Graded</poolType>
+                        <levels>
+                            <li>
+                                <quirk>AbsorptionSpeed_VeryBad</quirk>
+                                <upgradePointCost>0</upgradePointCost>
+                                <potentialPointCost>0</potentialPointCost>
+                            </li>
+                            <li>
+                                <quirk>AbsorptionSpeed_Bad</quirk>
+                                <upgradePointCost>2</upgradePointCost>
+                                <potentialPointCost>0</potentialPointCost>
+                            </li>
+                            <li>
+                                <quirk>AbsorptionSpeed_Normal</quirk>
+                                <upgradePointCost>3</upgradePointCost>
+                                <potentialPointCost>0</potentialPointCost>
+                            </li>
+                            <li>
+                                <quirk>AbsorptionSpeed_Good</quirk>
+                                <upgradePointCost>4</upgradePointCost>
+                                <potentialPointCost>1</potentialPointCost>
+                            </li>
+                            <li>
+                                <quirk>AbsorptionSpeed_VeryGood</quirk>
+                                <upgradePointCost>5</upgradePointCost>
+                                <potentialPointCost>1</potentialPointCost>
+                            </li>
+                            <li>
+                                <quirk>AbsorptionSpeed_Godlike</quirk>
+                                <upgradePointCost>8</upgradePointCost>
+                                <potentialPointCost>2</potentialPointCost>
+                            </li>
+                        </levels>
+                    </RimVore2Upgrade.LevelPoolDef>
+                </value>
+            </nomatch>
+        </match>
+    </Operation>
+
+</Patch>

@@ -3,8 +3,16 @@
   "WorkspaceRootPath": "D:\\steam\\steamapps\\common\\RimWorld\\Mods\\RimVore2-Upgrade\\Source\\RimVore2Upgrade\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{E9BD66DF-3A74-038D-9682-62FA22676868}|RimVore2Upgrade.csproj|d:\\steam\\steamapps\\common\\rimworld\\mods\\rimvore2-upgrade\\source\\rimvore2upgrade\\rimvore2upgrade.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E9BD66DF-3A74-038D-9682-62FA22676868}|RimVore2Upgrade.csproj|solutionrelative:rimvore2upgrade.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{E9BD66DF-3A74-038D-9682-62FA22676868}|RimVore2Upgrade.csproj|d:\\steam\\steamapps\\common\\rimworld\\mods\\rimvore2-upgrade\\source\\rimvore2upgrade\\rimvore2upgrade.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
       "RelativeMoniker": "D:0:0:{E9BD66DF-3A74-038D-9682-62FA22676868}|RimVore2Upgrade.csproj|solutionrelative:rimvore2upgrade.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9BD66DF-3A74-038D-9682-62FA22676868}|RimVore2Upgrade.csproj|d:\\steam\\steamapps\\common\\rimworld\\mods\\rimvore2-upgrade\\source\\rimvore2upgrade\\hediffs\\hediff_upgradestatboosts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9BD66DF-3A74-038D-9682-62FA22676868}|RimVore2Upgrade.csproj|solutionrelative:hediffs\\hediff_upgradestatboosts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,6 +27,31 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "RimVore2Upgrade.csproj",
+              "DocumentMoniker": "D:\\steam\\steamapps\\common\\RimWorld\\Mods\\RimVore2-Upgrade\\Source\\RimVore2Upgrade\\RimVore2Upgrade.csproj",
+              "RelativeDocumentMoniker": "RimVore2Upgrade.csproj",
+              "ToolTip": "D:\\steam\\steamapps\\common\\RimWorld\\Mods\\RimVore2-Upgrade\\Source\\RimVore2Upgrade\\RimVore2Upgrade.csproj",
+              "RelativeToolTip": "RimVore2Upgrade.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-30T05:38:01.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Hediff_UpgradeStatBoosts.cs",
+              "DocumentMoniker": "D:\\steam\\steamapps\\common\\RimWorld\\Mods\\RimVore2-Upgrade\\Source\\RimVore2Upgrade\\Hediffs\\Hediff_UpgradeStatBoosts.cs",
+              "RelativeDocumentMoniker": "Hediffs\\Hediff_UpgradeStatBoosts.cs",
+              "ToolTip": "D:\\steam\\steamapps\\common\\RimWorld\\Mods\\RimVore2-Upgrade\\Source\\RimVore2Upgrade\\Hediffs\\Hediff_UpgradeStatBoosts.cs",
+              "RelativeToolTip": "Hediffs\\Hediff_UpgradeStatBoosts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T04:59:08.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "RimVore2Upgrade",
               "DocumentMoniker": "D:\\steam\\steamapps\\common\\RimWorld\\Mods\\RimVore2-Upgrade\\Source\\RimVore2Upgrade\\RimVore2Upgrade.csproj",
               "RelativeDocumentMoniker": "RimVore2Upgrade.csproj",

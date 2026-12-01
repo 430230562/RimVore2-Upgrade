@@ -47,7 +47,7 @@ namespace RimVore2Upgrade
                 GUI.color = new Color(0.9f, 0.8f, 0.45f);
 
                 // Bottom-left of the card — clear of skills column and the top-right close (X)
-                Rect labelRect = new Rect(rect.x + 16f, rect.yMax - 12f, 280f, 22f);
+                Rect labelRect = new Rect(rect.xMax - 250, rect.yMax - 12f, 280f, 22f);
                 Widgets.Label(labelRect, line);
 
                 Text.Font = oldFont;

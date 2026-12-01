@@ -4,10 +4,10 @@
     <LangVersion>10.0</LangVersion>
     <Nullable>disable</Nullable>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
-    <OutputPath>..\..\1.5\Assemblies\</OutputPath>
+    <OutputPath>..\..\1.6\Assemblies\</OutputPath>
     <AssemblyName>RimVore2Upgrade</AssemblyName>
     <RootNamespace>RimVore2Upgrade</RootNamespace>
-    <BaseOutputPath>..\1.6</BaseOutputPath>
+    <BaseOutputPath>..\1.6\Assemblies\</BaseOutputPath>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="0Harmony">

@@ -53,7 +53,7 @@ namespace RimVore2Upgrade
             {
                 var p = pools[i];
                 Rect b = new Rect(inRect.x + (i % 4) * (btnW + 4f), y + (i / 4) * 26f, btnW, 24f);
-                if (Widgets.ButtonText(b, p.label.CapitalizeFirst(), active: selectedPool != p || true))
+                if (Widgets.ButtonText(b, p.LabelCap, active: selectedPool != p || true))
                     selectedPool = p;
             }
             y += ((pools.Count - 1) / 4 + 1) * 26f + 8f;
@@ -104,16 +104,26 @@ namespace RimVore2Upgrade
                 {
                     if (!has)
                     {
-                        if (Widgets.ButtonText(new Rect(bx, row.y + 6f, 80f, 26f), "RV2Upgrade_LevelAdd".Translate()))
+                        float needUp = lv.upgradePointCost;
+                        float needPot = lv.potentialPointCost;
+                        var d = UpgradeGameComponent.Active?.TryGet(pawn);
+                        bool canAfford = d != null && d.upgradePoints >= needUp && d.potential >= needPot;
+                        if (!canAfford) GUI.color = Color.gray;
+                        if (Widgets.ButtonText(new Rect(bx, row.y + 6f, 80f, 26f), "RV2Upgrade_LevelAdd".Translate()) && canAfford)
                             Try(pool, i);
+                        GUI.color = Color.white;
                     }
                     else
                     {
-                        if (Widgets.ButtonText(new Rect(bx, row.y + 6f, 80f, 26f), "RV2Upgrade_LevelRemove".Translate()))
+                        var d = UpgradeGameComponent.Active?.TryGet(pawn);
+                        bool canAfford = d != null && d.upgradePoints >= LevelUtility.RemoveOrDowngradeUpgradeCost;
+                        if (!canAfford) GUI.color = Color.gray;
+                        if (Widgets.ButtonText(new Rect(bx, row.y + 6f, 80f, 26f), "RV2Upgrade_LevelRemove".Translate()) && canAfford)
                         {
                             if (!LevelUtility.TryRemoveAdditive(pawn, pool, i, out string reason) && !reason.NullOrEmpty())
                                 Messages.Message(reason, MessageTypeDefOf.RejectInput, historical: false);
                         }
+                        GUI.color = Color.white;
                     }
                 }
                 else
@@ -136,8 +146,23 @@ namespace RimVore2Upgrade
                             else allowed = System.Math.Abs(i - currentExclusive) == 1;
                         }
 
-                        if (!allowed) GUI.color = Color.gray;
-                        if (Widgets.ButtonText(new Rect(bx, row.y + 6f, 80f, 26f), label) && allowed)
+                        float needUp, needPot;
+                        bool isUpgrade = currentExclusive < 0 || i > currentExclusive;
+                        if (pool.poolType == LevelPoolType.Graded && !isUpgrade)
+                        {
+                            needUp = LevelUtility.RemoveOrDowngradeUpgradeCost;
+                            needPot = 0f;
+                        }
+                        else
+                        {
+                            needUp = lv.upgradePointCost;
+                            needPot = lv.potentialPointCost;
+                        }
+                        var d2 = UpgradeGameComponent.Active?.TryGet(pawn);
+                        bool canAfford = d2 != null && d2.upgradePoints >= needUp && d2.potential >= needPot;
+                        bool enabled = allowed && canAfford;
+                        if (!enabled) GUI.color = Color.gray;
+                        if (Widgets.ButtonText(new Rect(bx, row.y + 6f, 80f, 26f), label) && enabled)
                             Try(pool, i);
                         GUI.color = Color.white;
                     }

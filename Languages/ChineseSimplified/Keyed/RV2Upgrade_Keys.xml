@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RV2Upgrade_SettingsCategory>RimVore-2 升级</RV2Upgrade_SettingsCategory>
   <RV2Upgrade_UpgradePointMultiplier>升级点倍率</RV2Upgrade_UpgradePointMultiplier>
@@ -6,16 +6,18 @@
   <RV2Upgrade_PotentialMultiplier>潜力值倍率</RV2Upgrade_PotentialMultiplier>
   <RV2Upgrade_PotentialUnlockCost>解锁一个路径/目标的潜力消耗</RV2Upgrade_PotentialUnlockCost>
   <RV2Upgrade_ExtraHumanoidRaces>额外人型种族 defName 列表</RV2Upgrade_ExtraHumanoidRaces>
-  <RV2Upgrade_ExtraHumanoidRacesHint>用逗号分隔的 ThingDef defName 列表，这些种族即使不是 Humanlike 也视为人型（例如某些 mod 动物）。</RV2Upgrade_ExtraHumanoidRacesHint>
+  <RV2Upgrade_ExtraHumanoidRacesHint>用逗号分隔的 ThingDef defName 列表，这些种族即使不是 Humanlike 也视为人型（例如某些 mod
+    动物）。</RV2Upgrade_ExtraHumanoidRacesHint>
   <RV2Upgrade_ApplyRaceList>应用种族列表</RV2Upgrade_ApplyRaceList>
-  <RV2Upgrade_FormulaHelp>非人型：体形 × 升级点倍率\n人型：体形 × 升级点倍率 × 人型倍率，并额外获得 潜力值倍率 点潜力\n仅致命目标（不含 Reform）会给予点数。\n可用潜力解锁路径，或在等级池（XML）中花费点数。</RV2Upgrade_FormulaHelp>
+  <RV2Upgrade_FormulaHelp>非人型：体形 × 升级点倍率\n人型：体形 × 升级点倍率 × 人型倍率，并额外获得 潜力值倍率 点潜力\n仅致命目标（不含
+    Reform）会给予点数。\n可用潜力解锁路径，或在等级池（XML）中花费点数。</RV2Upgrade_FormulaHelp>
   <RV2Upgrade_GainedPoints>{0} 通过致命吞食获得了 {1} 升级点（{2} 潜力值）。</RV2Upgrade_GainedPoints>
-  <RV2Upgrade_CardLine>升级点：{0}  |  潜力：{1}</RV2Upgrade_CardLine>
-  <RV2Upgrade_InspectLine>升级点：{0}  |  潜力：{1}</RV2Upgrade_InspectLine>
+  <RV2Upgrade_CardLine>升级点：{0} | 潜力：{1}</RV2Upgrade_CardLine>
+  <RV2Upgrade_InspectLine>升级点：{0} | 潜力：{1}</RV2Upgrade_InspectLine>
   <RV2Upgrade_OpenUnlock>解锁…</RV2Upgrade_OpenUnlock>
   <RV2Upgrade_OpenLevels>等级…</RV2Upgrade_OpenLevels>
   <RV2Upgrade_UnlockWindowTitle>解锁路径 / 目标 — {0}</RV2Upgrade_UnlockWindowTitle>
-  <RV2Upgrade_UnlockWindowInfo>当前潜力：{0}   |   每次解锁消耗：{1}</RV2Upgrade_UnlockWindowInfo>
+  <RV2Upgrade_UnlockWindowInfo>当前潜力：{0} | 每次解锁消耗：{1}</RV2Upgrade_UnlockWindowInfo>
   <RV2Upgrade_UnlockButton>解锁（{0}）</RV2Upgrade_UnlockButton>
   <RV2Upgrade_NoMissingEnablers>该角色已拥有全部可用的路径/目标解锁怪癖。</RV2Upgrade_NoMissingEnablers>
   <RV2Upgrade_AlreadyHasEnabler>已拥有：{0}</RV2Upgrade_AlreadyHasEnabler>
@@ -28,8 +30,8 @@
   <RV2Upgrade_NoLevelPools>未加载任何 LevelPoolDef。请在 Defs/LevelPools 下添加 XML。</RV2Upgrade_NoLevelPools>
   <RV2Upgrade_LevelPoolType>池类型：{0}</RV2Upgrade_LevelPoolType>
   <RV2Upgrade_PoolParallel>平行（任意切换）</RV2Upgrade_PoolParallel>
-  <RV2Upgrade_PoolAdditive>增添（可叠加）</RV2Upgrade_PoolAdditive>
-  <RV2Upgrade_PoolGraded>分级（仅相邻）\n降级固定消耗1升级点</RV2Upgrade_PoolGraded>
+  <RV2Upgrade_PoolAdditive>增添（可叠加）\n删除消耗1升级点</RV2Upgrade_PoolAdditive>
+  <RV2Upgrade_PoolGraded>分级（仅相邻）\n降级消耗1升级点</RV2Upgrade_PoolGraded>
   <RV2Upgrade_LevelOwned>[已拥有]</RV2Upgrade_LevelOwned>
   <RV2Upgrade_LevelCurrent>当前</RV2Upgrade_LevelCurrent>
   <RV2Upgrade_LevelCost>花费：{0} 升级点 / {1} 潜力</RV2Upgrade_LevelCost>
@@ -49,7 +51,7 @@
   <RV2Upgrade_OpenStats>属性…</RV2Upgrade_OpenStats>
   <RV2Upgrade_StatWindowTitle>属性升级 — {0}</RV2Upgrade_StatWindowTitle>
   <RV2Upgrade_NoStatUpgrades>未加载任何 StatUpgradeDef。请在 Defs/StatUpgrades 下添加 XML。</RV2Upgrade_NoStatUpgrades>
-  <RV2Upgrade_StatRowInfo>每级：{0}  |  花费：{1} 升级点 / {2} 潜力  |  当前合计：{3}</RV2Upgrade_StatRowInfo>
+  <RV2Upgrade_StatRowInfo>每级：{0} | 花费：{1} 升级点 / {2} 潜力 | 当前合计：{3}</RV2Upgrade_StatRowInfo>
   <RV2Upgrade_StatBuy>购买</RV2Upgrade_StatBuy>
   <RV2Upgrade_StatSell>降级</RV2Upgrade_StatSell>
   <RV2Upgrade_StatMaxLevel>{0} 已达最高等级（{1}）。</RV2Upgrade_StatMaxLevel>
@@ -57,11 +59,14 @@
   <RV2Upgrade_StatPurchased>{0} 将 {1} 升至 {2} 级（−{3} 升级点，−{4} 潜力）。</RV2Upgrade_StatPurchased>
 
 
-  <RV2Upgrade_ImpactBlock>冲击缓解  等级 {0}/{1}
-系数：体型比 × {2}%
-猎物总体型：{3}  |  捕食者体型：{4}  |  当前承伤偏移：{5}</RV2Upgrade_ImpactBlock>
+  <RV2Upgrade_ImpactBlock>冲击缓解 等级 {0}/{1}
+    系数：体型比 × {2}%
+    猎物总体型：{3} | 捕食者体型：{4} | 当前承伤偏移：{5}</RV2Upgrade_ImpactBlock>
   <RV2Upgrade_ImpactMax>冲击缓解已达最高等级。</RV2Upgrade_ImpactMax>
   <RV2Upgrade_ImpactPurchased>{0} 将冲击缓解升至 {1} 级（体型比 × {2}%，−{3} 潜力）。</RV2Upgrade_ImpactPurchased>
   <RV2Upgrade_ImpactTip>冲击缓解 Lv{0}（体型比×{1}%）：承伤系数 {2}</RV2Upgrade_ImpactTip>
 
+  <RV2Upgrade_NotPathGoalEnabler>此处只能解锁路径/目标类能力。</RV2Upgrade_NotPathGoalEnabler>
+  <RV2Upgrade_SectionSpecialty>特长（潜力）</RV2Upgrade_SectionSpecialty>
+  <RV2Upgrade_SectionUpgrade>升级（升级点）</RV2Upgrade_SectionUpgrade>
 </LanguageData>

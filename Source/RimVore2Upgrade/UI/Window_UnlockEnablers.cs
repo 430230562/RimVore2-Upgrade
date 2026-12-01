@@ -74,11 +74,9 @@ namespace RimVore2Upgrade
                 }
 
                 Rect btn = new Rect(row.xMax - 90f, row.y + 4f, 85f, 28f);
-                bool canTry = pot >= cost;
-                if (!canTry)
-                    GUI.color = Color.gray;
-
-                if (Widgets.ButtonText(btn, "RV2Upgrade_UnlockButton".Translate(cost.ToString("F0"))))
+                bool canAfford = pot >= cost;
+                if (!canAfford) GUI.color = Color.gray;
+                if (Widgets.ButtonText(btn, "RV2Upgrade_UnlockButton".Translate(cost.ToString("F0"))) && canAfford)
                 {
                     if (UnlockUtility.TryUnlock(pawn, def, out string reason))
                     {

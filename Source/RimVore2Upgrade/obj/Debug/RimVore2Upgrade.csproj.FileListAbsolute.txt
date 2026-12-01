@@ -5,6 +5,7 @@ D:\steam\steamapps\common\RimWorld\Mods\RimVore2-Upgrade\Source\RimVore2Upgrade\
 D:\steam\steamapps\common\RimWorld\Mods\RimVore2-Upgrade\Source\RimVore2Upgrade\obj\Debug\RimVore2Upgrade.csproj.CoreCompileInputs.cache
 D:\steam\steamapps\common\RimWorld\Mods\RimVore2-Upgrade\1.5\Assemblies\RimVore2Upgrade.dll
 D:\steam\steamapps\common\RimWorld\Mods\RimVore2-Upgrade\1.5\Assemblies\RimVore2Upgrade.pdb
-D:\steam\steamapps\common\RimWorld\Mods\RimVore2-Upgrade\Source\RimVore2Upgrade\obj\Debug\RimVore2.F5150D32.Up2Date
 D:\steam\steamapps\common\RimWorld\Mods\RimVore2-Upgrade\Source\RimVore2Upgrade\obj\Debug\RimVore2Upgrade.dll
 D:\steam\steamapps\common\RimWorld\Mods\RimVore2-Upgrade\Source\RimVore2Upgrade\obj\Debug\RimVore2Upgrade.pdb
+D:\steam\steamapps\common\RimWorld\Mods\RimVore2-Upgrade\1.6\Assemblies\RimVore2Upgrade.dll
+D:\steam\steamapps\common\RimWorld\Mods\RimVore2-Upgrade\1.6\Assemblies\RimVore2Upgrade.pdb

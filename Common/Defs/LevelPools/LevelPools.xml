@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+    <!--
+    LevelPoolDef
+    poolType: Parallel | Additive | Graded
+    Graded: levels ordered low → high
+    Each level: quirk, upgradePointCost, potentialPointCost
+  -->
+
+    <!-- Graded: weakest → strongest digestion -->
+    <!-- For everyone: The order must be from the lowest to the highest-->
+    <RimVore2Upgrade.LevelPoolDef>
+        <defName>RV2Upgrade_DigestionStrength</defName>
+        <label>digestion strength</label>
+        <description>Graded pool for digestion strength quirks. Upgrade costs the target level; downgrade costs 1 upgrade point.</description>
+        <poolType>Graded</poolType>
+        <levels>
+            <li>
+                <quirk>DigestionStrength_VeryBad</quirk>
+                <upgradePointCost>0</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>DigestionStrength_Bad</quirk>
+                <upgradePointCost>2</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>DigestionStrength_Normal</quirk>
+                <upgradePointCost>3</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>DigestionStrength_Good</quirk>
+                <upgradePointCost>4</upgradePointCost>
+                <potentialPointCost>1</potentialPointCost>
+            </li>
+            <li>
+                <quirk>DigestionStrength_VeryGood</quirk>
+                <upgradePointCost>5</upgradePointCost>
+                <potentialPointCost>1</potentialPointCost>
+            </li>
+            <li>
+                <quirk>DigestionStrength_Godlike</quirk>
+                <upgradePointCost>8</upgradePointCost>
+                <potentialPointCost>2</potentialPointCost>
+            </li>
+            <li>
+                <quirk>Cheat_InstantDigestion</quirk>
+                <upgradePointCost>0</upgradePointCost>
+                <potentialPointCost>10</potentialPointCost>
+            </li>
+        </levels>
+    </RimVore2Upgrade.LevelPoolDef>
+
+    <RimVore2Upgrade.LevelPoolDef>
+        <defName>RV2Upgrade_DigestionResistance</defName>
+        <label>digestion resistance</label>
+        <description>Graded pool for digestion resistance quirks. Upgrade costs the target level; downgrade costs 1 upgrade point.</description>
+        <poolType>Graded</poolType>
+        <levels>
+            <li>
+                <quirk>DigestionResistance_VeryBad</quirk>
+                <upgradePointCost>0</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>DigestionResistance_Bad</quirk>
+                <upgradePointCost>2</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>DigestionResistance_Normal</quirk>
+                <upgradePointCost>3</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>DigestionResistance_Good</quirk>
+                <upgradePointCost>4</upgradePointCost>
+                <potentialPointCost>1</potentialPointCost>
+            </li>
+            <li>
+                <quirk>DigestionResistance_VeryGood</quirk>
+                <upgradePointCost>5</upgradePointCost>
+                <potentialPointCost>1</potentialPointCost>
+            </li>
+            <li>
+                <quirk>Cheat_Indigestible</quirk>
+                <upgradePointCost>0</upgradePointCost>
+                <potentialPointCost>10</potentialPointCost>
+            </li>
+        </levels>
+    </RimVore2Upgrade.LevelPoolDef>
+
+    <RimVore2Upgrade.LevelPoolDef>
+        <defName>RV2Upgrade_GrappleStrength</defName>
+        <label>grapple strength</label>
+        <description>Graded pool for grapple strength quirks. Upgrade costs the target level; downgrade costs 1 upgrade point.</description>
+        <poolType>Graded</poolType>
+        <levels>
+            <li>
+                <quirk>GrappleStrength_VeryBad</quirk>
+                <upgradePointCost>0</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>GrappleStrength_Bad</quirk>
+                <upgradePointCost>2</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>GrappleStrength_Normal</quirk>
+                <upgradePointCost>3</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>GrappleStrength_Good</quirk>
+                <upgradePointCost>4</upgradePointCost>
+                <potentialPointCost>1</potentialPointCost>
+            </li>
+            <li>
+                <quirk>GrappleStrength_VeryGood</quirk>
+                <upgradePointCost>5</upgradePointCost>
+                <potentialPointCost>1</potentialPointCost>
+            </li>
+        </levels>
+    </RimVore2Upgrade.LevelPoolDef>
+
+
+    <!-- ItemDamage: Graded，从完全摧毁到完全无伤害 -->
+    <RimVore2Upgrade.LevelPoolDef>
+        <defName>RV2Upgrade_ItemDamage</defName>
+        <label>item damage</label>
+        <description>Graded pool for item damage quirks, ordered from complete destruction to no damage. Upgrade costs the target level; downgrade costs 1 upgrade point.</description>
+        <poolType>Graded</poolType>
+        <levels>
+            <li>
+                <quirk>ItemDamage_Traceless</quirk>
+                <upgradePointCost>0</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>ItemDamage_Moth</quirk>
+                <upgradePointCost>2</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>ItemDamage_Default</quirk>
+                <upgradePointCost>3</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>ItemDamage_FiberFriendly</quirk>
+                <upgradePointCost>4</upgradePointCost>
+                <potentialPointCost>1</potentialPointCost>
+            </li>
+            <li>
+                <quirk>ItemDamage_Spotless</quirk>
+                <upgradePointCost>5</upgradePointCost>
+                <potentialPointCost>1</potentialPointCost>
+            </li>
+        </levels>
+    </RimVore2Upgrade.LevelPoolDef>
+
+    <!-- Mobility: Graded, 6级 -->
+    <RimVore2Upgrade.LevelPoolDef>
+        <defName>RV2Upgrade_Mobility</defName>
+        <label>mobility</label>
+        <description>Graded pool for mobility quirks. Upgrade costs the target level; downgrade costs 1 upgrade point.</description>
+        <poolType>Graded</poolType>
+        <levels>
+            <li>
+                <quirk>Mobility_VeryBad</quirk>
+                <upgradePointCost>0</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>Mobility_Bad</quirk>
+                <upgradePointCost>2</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>Mobility_Normal</quirk>
+                <upgradePointCost>3</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>Mobility_Good</quirk>
+                <upgradePointCost>4</upgradePointCost>
+                <potentialPointCost>1</potentialPointCost>
+            </li>
+            <li>
+                <quirk>Mobility_VeryGood</quirk>
+                <upgradePointCost>5</upgradePointCost>
+                <potentialPointCost>1</potentialPointCost>
+            </li>
+            <li>
+                <quirk>Mobility_Godlike</quirk>
+                <upgradePointCost>8</upgradePointCost>
+                <potentialPointCost>2</potentialPointCost>
+            </li>
+            <li>
+                <quirk>Cheat_Hammerspace</quirk>
+                <upgradePointCost>0</upgradePointCost>
+                <potentialPointCost>10</potentialPointCost>
+            </li>
+        </levels>
+    </RimVore2Upgrade.LevelPoolDef>
+
+    <!-- NutritionEfficiency: Graded, 6级 -->
+    <RimVore2Upgrade.LevelPoolDef>
+        <defName>RV2Upgrade_NutritionEfficiency</defName>
+        <label>nutrition efficiency</label>
+        <description>Graded pool for predator nutrition efficiency quirks. Upgrade costs the target level; downgrade costs 1 upgrade point.</description>
+        <poolType>Graded</poolType>
+        <levels>
+            <li>
+                <quirk>NutritionEfficiency_VeryBad</quirk>
+                <upgradePointCost>0</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>NutritionEfficiency_Bad</quirk>
+                <upgradePointCost>2</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>NutritionEfficiency_Normal</quirk>
+                <upgradePointCost>3</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>NutritionEfficiency_Good</quirk>
+                <upgradePointCost>4</upgradePointCost>
+                <potentialPointCost>1</potentialPointCost>
+            </li>
+            <li>
+                <quirk>NutritionEfficiency_VeryGood</quirk>
+                <upgradePointCost>5</upgradePointCost>
+                <potentialPointCost>1</potentialPointCost>
+            </li>
+            <li>
+                <quirk>NutritionEfficiency_Godlike</quirk>
+                <upgradePointCost>8</upgradePointCost>
+                <potentialPointCost>2</potentialPointCost>
+            </li>
+        </levels>
+    </RimVore2Upgrade.LevelPoolDef>
+
+    <!-- PreyNutrition: Graded, 5级 -->
+    <RimVore2Upgrade.LevelPoolDef>
+        <defName>RV2Upgrade_PreyNutrition</defName>
+        <label>prey nutritiousness</label>
+        <description>Graded pool for prey nutritiousness quirks. Upgrade costs the target level; downgrade costs 1 upgrade point.</description>
+        <poolType>Graded</poolType>
+        <levels>
+            <li>
+                <quirk>PreyNutrition_VeryBad</quirk>
+                <upgradePointCost>0</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>PreyNutrition_Bad</quirk>
+                <upgradePointCost>2</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>PreyNutrition_Normal</quirk>
+                <upgradePointCost>3</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>PreyNutrition_Good</quirk>
+                <upgradePointCost>4</upgradePointCost>
+                <potentialPointCost>1</potentialPointCost>
+            </li>
+            <li>
+                <quirk>PreyNutrition_VeryGood</quirk>
+                <upgradePointCost>5</upgradePointCost>
+                <potentialPointCost>1</potentialPointCost>
+            </li>
+        </levels>
+    </RimVore2Upgrade.LevelPoolDef>
+
+    <!-- Persuasiveness: Graded, 5级 -->
+    <RimVore2Upgrade.LevelPoolDef>
+        <defName>RV2Upgrade_Persuasiveness</defName>
+        <label>persuasiveness</label>
+        <description>Graded pool for vore proposal persuasiveness quirks. Upgrade costs the target level; downgrade costs 1 upgrade point.</description>
+        <poolType>Graded</poolType>
+        <levels>
+            <li>
+                <quirk>Persuasiveness_VeryBad</quirk>
+                <upgradePointCost>0</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>Persuasiveness_Bad</quirk>
+                <upgradePointCost>2</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>Persuasiveness_Normal</quirk>
+                <upgradePointCost>3</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>Persuasiveness_Good</quirk>
+                <upgradePointCost>4</upgradePointCost>
+                <potentialPointCost>1</potentialPointCost>
+            </li>
+            <li>
+                <quirk>Persuasiveness_VeryGood</quirk>
+                <upgradePointCost>5</upgradePointCost>
+                <potentialPointCost>1</potentialPointCost>
+            </li>
+        </levels>
+    </RimVore2Upgrade.LevelPoolDef>
+
+    <!-- StorageCapacity: Graded, 6级 -->
+    <RimVore2Upgrade.LevelPoolDef>
+        <defName>RV2Upgrade_StorageCapacity</defName>
+        <label>storage capacity</label>
+        <description>Graded pool for storage capacity quirks. Upgrade costs the target level; downgrade costs 1 upgrade point.</description>
+        <poolType>Graded</poolType>
+        <levels>
+            <li>
+                <quirk>StorageCapacity_VeryBad</quirk>
+                <upgradePointCost>0</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>StorageCapacity_Bad</quirk>
+                <upgradePointCost>2</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>StorageCapacity_Normal</quirk>
+                <upgradePointCost>3</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>StorageCapacity_Good</quirk>
+                <upgradePointCost>4</upgradePointCost>
+                <potentialPointCost>1</potentialPointCost>
+            </li>
+            <li>
+                <quirk>StorageCapacity_VeryGood</quirk>
+                <upgradePointCost>5</upgradePointCost>
+                <potentialPointCost>1</potentialPointCost>
+            </li>
+            <li>
+                <quirk>StorageCapacity_Godlike</quirk>
+                <upgradePointCost>8</upgradePointCost>
+                <potentialPointCost>2</potentialPointCost>
+            </li>
+            <li>
+                <quirk>Cheat_InfiniteCapacity</quirk>
+                <upgradePointCost>0</upgradePointCost>
+                <potentialPointCost>10</potentialPointCost>
+            </li>
+        </levels>
+
+    </RimVore2Upgrade.LevelPoolDef>
+
+    <!-- StruggleCapability: Additive, 两个可叠加阻断 -->
+    <RimVore2Upgrade.LevelPoolDef>
+        <defName>RV2Upgrade_StruggleCapability</defName>
+        <label>struggle capability</label>
+        <description>Additive pool. Add any missing struggle capability blocker; remove costs 1 upgrade point.</description>
+        <poolType>Additive</poolType>
+        <levels>
+            <li>
+                <quirk>StruggleCapability_NoStruggleAsPrey</quirk>
+                <upgradePointCost>0</upgradePointCost>
+                <potentialPointCost>2</potentialPointCost>
+            </li>
+            <li>
+                <quirk>StruggleCapability_NoStruggleAsPredator</quirk>
+                <upgradePointCost>0</upgradePointCost>
+                <potentialPointCost>2</potentialPointCost>
+            </li>
+        </levels>
+    </RimVore2Upgrade.LevelPoolDef>
+
+    <!-- StruggleStrength_Prey: Graded, 3级 -->
+    <RimVore2Upgrade.LevelPoolDef>
+        <defName>RV2Upgrade_StruggleStrength_Prey</defName>
+        <label>struggle strength (prey)</label>
+        <description>Graded pool for prey-side struggle strength. Upgrade costs the target level; downgrade costs 1 upgrade point.</description>
+        <poolType>Graded</poolType>
+        <levels>
+            <li>
+                <quirk>StruggleStrength_Prey_Bad</quirk>
+                <upgradePointCost>2</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>StruggleStrength_Prey_Normal</quirk>
+                <upgradePointCost>3</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>StruggleStrength_Prey_Good</quirk>
+                <upgradePointCost>4</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+        </levels>
+    </RimVore2Upgrade.LevelPoolDef>
+
+    <!-- StruggleStrength_Predator: Graded, 3级 -->
+    <RimVore2Upgrade.LevelPoolDef>
+        <defName>RV2Upgrade_StruggleStrength_Predator</defName>
+        <label>struggle strength (predator)</label>
+        <description>Graded pool for predator-side struggle strength. Upgrade costs the target level; downgrade costs 1 upgrade point.</description>
+        <poolType>Graded</poolType>
+        <levels>
+            <li>
+                <quirk>StruggleStrength_Predator_Bad</quirk>
+                <upgradePointCost>0</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>StruggleStrength_Predator_Normal</quirk>
+                <upgradePointCost>2</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>StruggleStrength_Predator_Good</quirk>
+                <upgradePointCost>3</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+        </levels>
+    </RimVore2Upgrade.LevelPoolDef>
+
+    <!-- SwallowSpeed: Graded, 5级 -->
+    <RimVore2Upgrade.LevelPoolDef>
+        <defName>RV2Upgrade_SwallowSpeed</defName>
+        <label>swallow speed</label>
+        <description>Graded pool for swallow speed quirks. Upgrade costs the target level; downgrade costs 1 upgrade point.</description>
+        <poolType>Graded</poolType>
+        <levels>
+            <li>
+                <quirk>SwallowSpeed_VeryBad</quirk>
+                <upgradePointCost>0</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>SwallowSpeed_Bad</quirk>
+                <upgradePointCost>2</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>SwallowSpeed_Normal</quirk>
+                <upgradePointCost>3</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>SwallowSpeed_Good</quirk>
+                <upgradePointCost>4</upgradePointCost>
+                <potentialPointCost>1</potentialPointCost>
+            </li>
+            <li>
+                <quirk>SwallowSpeed_VeryGood</quirk>
+                <upgradePointCost>5</upgradePointCost>
+                <potentialPointCost>1</potentialPointCost>
+            </li>
+            <li>
+                <quirk>Cheat_InstantSwallow</quirk>
+                <upgradePointCost>0</upgradePointCost>
+                <potentialPointCost>10</potentialPointCost>
+            </li>
+        </levels>
+    </RimVore2Upgrade.LevelPoolDef>
+
+    <!-- Parallel: switch freely among these animal-diet attitudes -->
+    <RimVore2Upgrade.LevelPoolDef>
+        <defName>RV2Upgrade_InternalTemperature</defName>
+        <label>internal temperature</label>
+        <description>Parallel pool for internal temperature quirks. Switch to any temperature; cost is the target level's cost, increasing with distance from normal.</description>
+        <poolType>Parallel</poolType>
+        <levels>
+            <li>
+                <quirk>InternalTemperature_Hot</quirk>
+                <upgradePointCost>3</upgradePointCost>
+                <potentialPointCost>1</potentialPointCost>
+            </li>
+            <li>
+                <quirk>InternalTemperature_Warm</quirk>
+                <upgradePointCost>2</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>InternalTemperature_Normal</quirk>
+                <upgradePointCost>1</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>InternalTemperature_Cold</quirk>
+                <upgradePointCost>2</upgradePointCost>
+                <potentialPointCost>0</potentialPointCost>
+            </li>
+            <li>
+                <quirk>InternalTemperature_Freezing</quirk>
+                <upgradePointCost>3</upgradePointCost>
+                <potentialPointCost>1</potentialPointCost>
+            </li>
+        </levels>
+    </RimVore2Upgrade.LevelPoolDef>
+
+    <!-- Additive: stack goal enablers (potential-priced, same idea as Unlock window) -->
+    <RimVore2Upgrade.LevelPoolDef>
+        <defName>RV2Upgrade_GoalEnablers</defName>
+        <label>goal enablers</label>
+        <description>Additive pool. Add any missing goal enabler; remove costs 1 upgrade point.</description>
+        <poolType>Additive</poolType>
+        <levels>
+            <li>
+                <quirk>Enablers_Core_Goal_Digest</quirk>
+                <upgradePointCost>0</upgradePointCost>
+                <potentialPointCost>2</potentialPointCost>
+            </li>
+            <li>
+                <quirk>Enablers_Core_Goal_Heal</quirk>
+                <upgradePointCost>0</upgradePointCost>
+                <potentialPointCost>2</potentialPointCost>
+            </li>
+            <li>
+                <quirk>Enablers_Core_Goal_TempEndo</quirk>
+                <upgradePointCost>0</upgradePointCost>
+                <potentialPointCost>2</potentialPointCost>
+            </li>
+            <li>
+                <quirk>Enablers_Core_Goal_Longendo</quirk>
+                <upgradePointCost>0</upgradePointCost>
+                <potentialPointCost>2</potentialPointCost>
+            </li>
+            <li>
+                <quirk>Enablers_Core_Goal_Reform</quirk>
+                <upgradePointCost>1</upgradePointCost>
+                <potentialPointCost>2</potentialPointCost>
+            </li>
+        </levels>
+    </RimVore2Upgrade.LevelPoolDef>
+
+</Defs>
