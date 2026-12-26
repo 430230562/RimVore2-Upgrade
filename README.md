@@ -1,44 +1,19 @@
-# RimVore-2 Upgrade (Core)
+# RimVore-2 Upgrade v0.7.1
 
-## What this core does
+## 编译
 
-When a predator **successfully finishes a fatal vore goal** (anything with `IsLethal == true`), **except Reform**:
+1. 用 Visual Studio / Rider 打开 `Source/RimVore2Upgrade/RimVore2Upgrade.csproj`
+2. 引用路径改为你本机的：
+   - `RimWorldWin64_Data/Managed/Assembly-CSharp.dll`
+   - `UnityEngine*.dll`（同目录）
+   - `0Harmony.dll`（Harmony mod 的 Assemblies）
+   - `RimVore2.dll`（RimVore-2 的 Assemblies）
+3. 目标框架：.NET Framework 4.7.2（或与当前 RimWorld 一致）
+4. 编译输出 `RimVore2Upgrade.dll` 放到本 mod 的 `Assemblies/` 文件夹
 
-| Prey type | Upgrade points | Potential |
-|-----------|----------------|-----------|
-| Animal / Mechanoid / Entity / other non-humanoid | `BodySize × upgradePointMultiplier` | 0 |
-| Humanoid (`RaceProps.Humanlike` or listed extra race) | `BodySize × upgradePointMultiplier × humanoidMultiplier` | `potentialMultiplier` |
+## 依赖
 
-Defaults: upgradePointMultiplier=1, humanoidMultiplier=3, potentialMultiplier=1  
-All three are adjustable with **sliders** in Mod Settings.
+- Harmony
+- RimVore-2
 
-Extra humanoid races: comma-separated `ThingDef` defNames in settings (you fill this list).
-
-## Hook
-
-Harmony postfix on `RimVore2.VoreGoalDef.IncrementRecords`  
-(called from `PostVoreUtility.ResolveVore` when a vore path fully completes)
-
-## Build
-
-1. Install .NET SDK 6+ (targets net48).
-2. Set environment variables or edit the `.csproj` HintPaths:
-   - `RimWorldManaged` → RimWorld `RimWorldWin64_Data/Managed`
-   - `RimWorldMods` → your Mods folder (needs Harmony + RimVore-2 assemblies)
-3. `dotnet build Source/RimVore2Upgrade/RimVore2Upgrade.csproj`
-4. Copy `RimVore2Upgrade.dll` into `1.5/Assemblies/` and `1.6/Assemblies/` as needed.
-
-## Data storage
-
-`UpgradeGameComponent` (GameComponent) holds per-pawn `upgradePoints` and `potential` keyed by `thingIDNumber`.
-
-## Next steps (not in this core)
-
-- Spend upgrade points (abilities, stats, body growth, etc.)
-- UI to inspect points on a pawn
-- Potential-related progression trees
-
-## UI (v0.2)
-
-- **Pawn Vore inspect tab (RV2 Tabs_PawnVore): shows Upgrade / Potential at the top.
-- **Inspect pane** (selected pawn): shows the same line only when the pawn has >0 points.
+可选 DLC：Biotech（基因提取）、Royalty（灵能提取）
