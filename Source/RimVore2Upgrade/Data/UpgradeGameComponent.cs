@@ -7,6 +7,9 @@ namespace RimVore2Upgrade
     {
         private Dictionary<int, UpgradePawnData> data = new Dictionary<int, UpgradePawnData>();
 
+        /// <summary>Whole-game one-shot scan for pre-existing RV2World counters (never repeats).</summary>
+        private bool priorFatalMigrationDone;
+
         public UpgradeGameComponent(Game game) { }
 
         /// <summary>
@@ -38,6 +41,7 @@ namespace RimVore2Upgrade
         {
             base.ExposeData();
             Scribe_Collections.Look(ref data, "upgradeData", LookMode.Value, LookMode.Deep);
+            Scribe_Values.Look(ref priorFatalMigrationDone, "priorFatalMigrationDone", false);
             if (data == null)
                 data = new Dictionary<int, UpgradePawnData>();
         }
@@ -45,10 +49,17 @@ namespace RimVore2Upgrade
         public override void FinalizeInit()
         {
             base.FinalizeInit();
-            if (Verse.Current.Game?.Maps == null) return;
-            foreach (Map map in Verse.Current.Game.Maps)
+            if (Verse.Current.Game?.Maps != null)
             {
-                foreach (Pawn p in map.mapPawns.AllPawns)
+                foreach (Map map in Verse.Current.Game.Maps)
+                {
+                    foreach (Pawn p in map.mapPawns.AllPawns)
+                        RestoreHediffIfNeeded(p);
+                }
+            }
+            if (Verse.Current.Game?.World?.worldPawns != null)
+            {
+                foreach (Pawn p in Verse.Current.Game.World.worldPawns.AllPawnsAlive)
                     RestoreHediffIfNeeded(p);
             }
         }
@@ -57,8 +68,74 @@ namespace RimVore2Upgrade
         {
             if (p == null) return;
             var d = TryGet(p);
-            if (d?.statUpgradeLevels == null || d.statUpgradeLevels.Count == 0) return;
-            StatUpgradeUtility.EnsureHediff(p);
+            if (d?.statUpgradeLevels != null && d.statUpgradeLevels.Count > 0)
+                StatUpgradeUtility.EnsureHediff(p);
+            if (d != null && d.remoteVore)
+                SpecialtyUtility.EnsureRemoteVoreAbility(p);
+        }
+
+        /// <summary>
+        /// One-shot only: pawns generated before GameComponent existed, or
+        /// saves that had RV2World counters before this mod was added.
+        /// Never runs again after priorFatalMigrationDone is saved.
+        /// Fresh generation is handled solely by Patch_PawnGenerator_PriorFatalPoints.
+        /// </summary>
+        public override void StartedNewGame()
+        {
+            base.StartedNewGame();
+            TryMigratePriorFatalOnce();
+        }
+
+        public override void LoadedGame()
+        {
+            base.LoadedGame();
+            TryMigratePriorFatalOnce();
+        }
+
+        void TryMigratePriorFatalOnce()
+        {
+            // Only when RV2World is loaded
+            if (DefDatabase<HediffDef>.GetNamedSilentFail("RV2World_FatalHumanPreyCounter") == null)
+            {
+                priorFatalMigrationDone = true;
+                return;
+            }
+
+            if (priorFatalMigrationDone)
+                return;
+
+            priorFatalMigrationDone = true;
+
+            int granted = 0;
+            void consider(Pawn p)
+            {
+                if (p == null) return;
+                var d = TryGet(p);
+                if (d != null && d.priorFatalPointsGranted) return;
+                float beforeUp = d?.upgradePoints ?? 0f;
+                Patch_PawnGenerator_PriorFatalPoints.TryGrantFromPriorFatal(p);
+                var after = TryGet(p);
+                if (after != null && after.priorFatalPointsGranted && after.upgradePoints > beforeUp)
+                    granted++;
+            }
+
+            if (Verse.Current.Game?.Maps != null)
+            {
+                foreach (Map map in Verse.Current.Game.Maps)
+                {
+                    foreach (Pawn p in map.mapPawns.AllPawns)
+                        consider(p);
+                }
+            }
+
+            if (Verse.Current.Game?.World?.worldPawns != null)
+            {
+                foreach (Pawn p in Verse.Current.Game.World.worldPawns.AllPawnsAlive)
+                    consider(p);
+            }
+
+            if (Prefs.DevMode && granted > 0)
+                Log.Message($"[RV2-Upgrade] Prior-fatal migration once: granted to {granted} pawn(s).");
         }
     }
 }

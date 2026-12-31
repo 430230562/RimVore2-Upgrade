@@ -11,6 +11,19 @@ namespace RimVore2Upgrade
         public float potentialMultiplier = 1f;
         public float potentialUnlockCost = 2f;
 
+        /// <summary>
+        /// When RV2World spawns a pawn with prior fatal-prey count N, grant
+        /// N × (BodySize 1 humanoid reward) × this factor.
+        /// Default 0.5 = “partial” history points.
+        /// </summary>
+        public float priorFatalPointFactor = 0.5f;
+
+        /// <summary>
+        /// Fraction of prey's upgrade/potential points gained when fatally digesting them.
+        /// Default 0.2.
+        /// </summary>
+        public float preyPointsAbsorbFactor = 0.2f;
+
         public List<string> extraHumanoidRaceDefNames = new List<string>();
 
         public override void ExposeData()
@@ -19,6 +32,8 @@ namespace RimVore2Upgrade
             Scribe_Values.Look(ref humanoidMultiplier, "humanoidMultiplier", 3f);
             Scribe_Values.Look(ref potentialMultiplier, "potentialMultiplier", 1f);
             Scribe_Values.Look(ref potentialUnlockCost, "potentialUnlockCost", 2f);
+            Scribe_Values.Look(ref priorFatalPointFactor, "priorFatalPointFactor", 0.5f);
+            Scribe_Values.Look(ref preyPointsAbsorbFactor, "preyPointsAbsorbFactor", 0.2f);
             Scribe_Collections.Look(ref extraHumanoidRaceDefNames, "extraHumanoidRaceDefNames", LookMode.Value);
             if (extraHumanoidRaceDefNames == null)
                 extraHumanoidRaceDefNames = new List<string>();
@@ -45,6 +60,16 @@ namespace RimVore2Upgrade
             listing.GapLine();
             listing.Label("RV2Upgrade_PotentialUnlockCost".Translate() + ": " + potentialUnlockCost.ToString("F0"));
             potentialUnlockCost = Mathf.Round(listing.Slider(potentialUnlockCost, 0f, 20f));
+
+            listing.GapLine();
+            listing.Label("RV2Upgrade_PriorFatalFactor".Translate() + ": " + priorFatalPointFactor.ToString("F2"));
+            listing.Label("RV2Upgrade_PriorFatalFactorHint".Translate());
+            priorFatalPointFactor = listing.Slider(priorFatalPointFactor, 0f, 2f);
+
+            listing.GapLine();
+            listing.Label("RV2Upgrade_PreyAbsorbFactor".Translate() + ": " + preyPointsAbsorbFactor.ToString("F2"));
+            listing.Label("RV2Upgrade_PreyAbsorbFactorHint".Translate());
+            preyPointsAbsorbFactor = listing.Slider(preyPointsAbsorbFactor, 0f, 2f);
 
             listing.GapLine();
             listing.Label("RV2Upgrade_ExtraHumanoidRaces".Translate());

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8" ?>
 <LanguageData>
   <RV2Upgrade_SettingsCategory>RimVore-2 升级</RV2Upgrade_SettingsCategory>
   <RV2Upgrade_UpgradePointMultiplier>升级点倍率</RV2Upgrade_UpgradePointMultiplier>
@@ -6,18 +6,16 @@
   <RV2Upgrade_PotentialMultiplier>潜力值倍率</RV2Upgrade_PotentialMultiplier>
   <RV2Upgrade_PotentialUnlockCost>解锁一个路径/目标的潜力消耗</RV2Upgrade_PotentialUnlockCost>
   <RV2Upgrade_ExtraHumanoidRaces>额外人型种族 defName 列表</RV2Upgrade_ExtraHumanoidRaces>
-  <RV2Upgrade_ExtraHumanoidRacesHint>用逗号分隔的 ThingDef defName 列表，这些种族即使不是 Humanlike 也视为人型（例如某些 mod
-    动物）。</RV2Upgrade_ExtraHumanoidRacesHint>
+  <RV2Upgrade_ExtraHumanoidRacesHint>用逗号分隔的 ThingDef defName 列表，这些种族即使不是 Humanlike 也视为人型（例如某些 mod 动物）。</RV2Upgrade_ExtraHumanoidRacesHint>
   <RV2Upgrade_ApplyRaceList>应用种族列表</RV2Upgrade_ApplyRaceList>
-  <RV2Upgrade_FormulaHelp>非人型：体形 × 升级点倍率\n人型：体形 × 升级点倍率 × 人型倍率，并额外获得 潜力值倍率 点潜力\n仅致命目标（不含
-    Reform）会给予点数。\n可用潜力解锁路径，或在等级池（XML）中花费点数。</RV2Upgrade_FormulaHelp>
+  <RV2Upgrade_FormulaHelp>非人型：体形 × 升级点倍率\n人型：体形 × 升级点倍率 × 人型倍率，并额外获得 潜力值倍率 点潜力\n仅致命目标（不含 Reform）会给予点数。\n可用潜力解锁路径，或在等级池（XML）中花费点数。</RV2Upgrade_FormulaHelp>
   <RV2Upgrade_GainedPoints>{0} 通过致命吞食获得了 {1} 升级点（{2} 潜力值）。</RV2Upgrade_GainedPoints>
-  <RV2Upgrade_CardLine>升级点：{0} | 潜力：{1}</RV2Upgrade_CardLine>
-  <RV2Upgrade_InspectLine>升级点：{0} | 潜力：{1}</RV2Upgrade_InspectLine>
+  <RV2Upgrade_CardLine>升级点：{0}  |  潜力：{1}</RV2Upgrade_CardLine>
+  <RV2Upgrade_InspectLine>升级点：{0}  |  潜力：{1}</RV2Upgrade_InspectLine>
   <RV2Upgrade_OpenUnlock>解锁…</RV2Upgrade_OpenUnlock>
   <RV2Upgrade_OpenLevels>等级…</RV2Upgrade_OpenLevels>
   <RV2Upgrade_UnlockWindowTitle>解锁路径 / 目标 — {0}</RV2Upgrade_UnlockWindowTitle>
-  <RV2Upgrade_UnlockWindowInfo>当前潜力：{0} | 每次解锁消耗：{1}</RV2Upgrade_UnlockWindowInfo>
+  <RV2Upgrade_UnlockWindowInfo>当前潜力：{0}   |   每次解锁消耗：{1}</RV2Upgrade_UnlockWindowInfo>
   <RV2Upgrade_UnlockButton>解锁（{0}）</RV2Upgrade_UnlockButton>
   <RV2Upgrade_NoMissingEnablers>该角色已拥有全部可用的路径/目标解锁怪癖。</RV2Upgrade_NoMissingEnablers>
   <RV2Upgrade_AlreadyHasEnabler>已拥有：{0}</RV2Upgrade_AlreadyHasEnabler>
@@ -30,8 +28,8 @@
   <RV2Upgrade_NoLevelPools>未加载任何 LevelPoolDef。请在 Defs/LevelPools 下添加 XML。</RV2Upgrade_NoLevelPools>
   <RV2Upgrade_LevelPoolType>池类型：{0}</RV2Upgrade_LevelPoolType>
   <RV2Upgrade_PoolParallel>平行（任意切换）</RV2Upgrade_PoolParallel>
-  <RV2Upgrade_PoolAdditive>增添（可叠加）\n删除消耗1升级点</RV2Upgrade_PoolAdditive>
-  <RV2Upgrade_PoolGraded>分级（仅相邻）\n降级消耗1升级点</RV2Upgrade_PoolGraded>
+  <RV2Upgrade_PoolAdditive>增添（可叠加）</RV2Upgrade_PoolAdditive>
+  <RV2Upgrade_PoolGraded>分级（仅相邻）</RV2Upgrade_PoolGraded>
   <RV2Upgrade_LevelOwned>[已拥有]</RV2Upgrade_LevelOwned>
   <RV2Upgrade_LevelCurrent>当前</RV2Upgrade_LevelCurrent>
   <RV2Upgrade_LevelCost>花费：{0} 升级点 / {1} 潜力</RV2Upgrade_LevelCost>
@@ -51,7 +49,7 @@
   <RV2Upgrade_OpenStats>属性…</RV2Upgrade_OpenStats>
   <RV2Upgrade_StatWindowTitle>属性升级 — {0}</RV2Upgrade_StatWindowTitle>
   <RV2Upgrade_NoStatUpgrades>未加载任何 StatUpgradeDef。请在 Defs/StatUpgrades 下添加 XML。</RV2Upgrade_NoStatUpgrades>
-  <RV2Upgrade_StatRowInfo>每级：{0} | 花费：{1} 升级点 / {2} 潜力 | 当前合计：{3}</RV2Upgrade_StatRowInfo>
+  <RV2Upgrade_StatRowInfo>每级：{0}  |  花费：{1} 升级点 / {2} 潜力  |  当前合计：{3}</RV2Upgrade_StatRowInfo>
   <RV2Upgrade_StatBuy>购买</RV2Upgrade_StatBuy>
   <RV2Upgrade_StatSell>降级</RV2Upgrade_StatSell>
   <RV2Upgrade_StatMaxLevel>{0} 已达最高等级（{1}）。</RV2Upgrade_StatMaxLevel>
@@ -59,9 +57,9 @@
   <RV2Upgrade_StatPurchased>{0} 将 {1} 升至 {2} 级（−{3} 升级点，−{4} 潜力）。</RV2Upgrade_StatPurchased>
 
 
-  <RV2Upgrade_ImpactBlock>冲击缓解 等级 {0}/{1}
-    系数：体型比 × {2}%
-    猎物总体型：{3} | 捕食者体型：{4} | 当前承伤偏移：{5}</RV2Upgrade_ImpactBlock>
+  <RV2Upgrade_ImpactBlock>冲击缓解  等级 {0}/{1}
+系数：体型比 × {2}%
+猎物总体型：{3}  |  捕食者体型：{4}  |  当前承伤偏移：{5}</RV2Upgrade_ImpactBlock>
   <RV2Upgrade_ImpactMax>冲击缓解已达最高等级。</RV2Upgrade_ImpactMax>
   <RV2Upgrade_ImpactPurchased>{0} 将冲击缓解升至 {1} 级（体型比 × {2}%，−{3} 潜力）。</RV2Upgrade_ImpactPurchased>
   <RV2Upgrade_ImpactTip>冲击缓解 Lv{0}（体型比×{1}%）：承伤系数 {2}</RV2Upgrade_ImpactTip>
@@ -69,4 +67,84 @@
   <RV2Upgrade_NotPathGoalEnabler>此处只能解锁路径/目标类能力。</RV2Upgrade_NotPathGoalEnabler>
   <RV2Upgrade_SectionSpecialty>特长（潜力）</RV2Upgrade_SectionSpecialty>
   <RV2Upgrade_SectionUpgrade>升级（升级点）</RV2Upgrade_SectionUpgrade>
+
+  <RV2Upgrade_GeneExtractionTitle>基因提取</RV2Upgrade_GeneExtractionTitle>
+  <RV2Upgrade_GeneExtractionDesc>花费 8 潜力。消化类人生物后，掉落含其 1～2 个基因的基因包（需 Biotech）。</RV2Upgrade_GeneExtractionDesc>
+  <RV2Upgrade_PsyExtractionTitle>灵能提取</RV2Upgrade_PsyExtractionTitle>
+  <RV2Upgrade_PsyExtractionDesc>花费 10 潜力。消化带启灵神经的生物后，50% 概率掉落原版启灵装置（需 Royalty）。</RV2Upgrade_PsyExtractionDesc>
+  <RV2Upgrade_ExpandedGutBlock>拓展肠道  等级 {0}/{1}  （食物上限 +{2}%）</RV2Upgrade_ExpandedGutBlock>
+  <RV2Upgrade_SpecialtyOwned>已经解锁。</RV2Upgrade_SpecialtyOwned>
+  <RV2Upgrade_GeneExtractionBought>{0} 解锁了基因提取。</RV2Upgrade_GeneExtractionBought>
+  <RV2Upgrade_PsyExtractionBought>{0} 解锁了灵能提取。</RV2Upgrade_PsyExtractionBought>
+  <RV2Upgrade_ExpandedGutBought>{0} 将拓展肠道升至 {1} 级（食物上限 +{2}%）。</RV2Upgrade_ExpandedGutBought>
+  <RV2Upgrade_ExpandedGutMax>拓展肠道已达最高等级。</RV2Upgrade_ExpandedGutMax>
+  <RV2Upgrade_GenePackDropped>{0} 从 {1} 身上提取出基因包。</RV2Upgrade_GenePackDropped>
+  <RV2Upgrade_PsylinkItemDropped>{0} 从 {1} 处获得了启灵装置。</RV2Upgrade_PsylinkItemDropped>
+  <RV2Upgrade_PsylinkGained>{0} 从 {1} 吸收了启灵能量（心灵联系 +1）。</RV2Upgrade_PsylinkGained>
+  <RV2Upgrade_PsylinkFailed>{0} 未能稳定启灵残渣。</RV2Upgrade_PsylinkFailed>
+
+
+  <RV2Upgrade_RepairGlandTitle>修复腺体</RV2Upgrade_RepairGlandTitle>
+  <RV2Upgrade_RepairGlandDesc>花费 8 潜力。需要「一尘不染的消化」(ItemDamage_Spotless)。完成消化后，衣物与武器恢复满耐久，并去除死者衣物标签。</RV2Upgrade_RepairGlandDesc>
+  <RV2Upgrade_NeedSpotless>需要拥有「一尘不染的消化」怪癖 (ItemDamage_Spotless)。</RV2Upgrade_NeedSpotless>
+  <RV2Upgrade_RepairGlandBought>{0} 解锁了修复腺体。</RV2Upgrade_RepairGlandBought>
+  <RV2Upgrade_RepairGlandTriggered>{0} 的修复腺体将猎物装备恢复至完好状态。</RV2Upgrade_RepairGlandTriggered>
+
+
+  <RV2Upgrade_PriorFatalFactor>生成时致命计数点数倍率（RV2World）</RV2Upgrade_PriorFatalFactor>
+  <RV2Upgrade_PriorFatalFactorHint>当 RV2World 生成带有「人类猎物吞噬计数」的角色时，每计 1 次按体型1的类人奖励 × 此倍率给予升级点与潜力（默认 0.5 为「部分」点数）。</RV2Upgrade_PriorFatalFactorHint>
+
+
+  <RV2Upgrade_PreyAbsorbFactor>猎物点数吸收倍率</RV2Upgrade_PreyAbsorbFactor>
+  <RV2Upgrade_PreyAbsorbFactorHint>致命消化已有升级点/潜力的猎物时，额外获得猎物点数的该比例（默认 0.2）。与体型公式独立叠加。</RV2Upgrade_PreyAbsorbFactorHint>
+  <RV2Upgrade_GainedPointsWithAbsorb>{0} 获得了 {1} 升级点 / {2} 潜力（其中从猎物吸收 {3} / {4}）。</RV2Upgrade_GainedPointsWithAbsorb>
+
+
+  <RV2Upgrade_RemoteVoreTitle>远程吞噬（魔法尾巴）</RV2Upgrade_RemoteVoreTitle>
+  <RV2Upgrade_RemoteVoreDesc>花费 12 潜力。需要同时启用 Tail Addon。永久解锁远程吞噬能力（与魔法尾巴相同），无需装备尾巴。</RV2Upgrade_RemoteVoreDesc>
+  <RV2Upgrade_NeedTailAddon>需要同时启用 RV2 Tail Addon（kayurin.RV2SkipJavelin）。</RV2Upgrade_NeedTailAddon>
+  <RV2Upgrade_RemoteVoreBought>{0} 解锁了远程吞噬。</RV2Upgrade_RemoteVoreBought>
+
+
+  <RV2Upgrade_RemoteVoreMultiTitle>九尾范围远程吞噬</RV2Upgrade_RemoteVoreMultiTitle>
+  <RV2Upgrade_RemoteVoreMultiDesc>花费 12 潜力。需先解锁远程吞噬。永久获得九尾范围远程吞噬能力（与魔法九尾相同），无需装备。</RV2Upgrade_RemoteVoreMultiDesc>
+  <RV2Upgrade_NeedRemoteVoreFirst>请先解锁远程吞噬。</RV2Upgrade_NeedRemoteVoreFirst>
+  <RV2Upgrade_RemoteVoreMultiBought>{0} 解锁了九尾范围远程吞噬。</RV2Upgrade_RemoteVoreMultiBought>
+
+
+  <RV2Upgrade_EnemyImpactSection>敌方冲击缓解生成</RV2Upgrade_EnemyImpactSection>
+  <RV2Upgrade_EnemyImpactEnabled>启用敌方冲击缓解捕食者</RV2Upgrade_EnemyImpactEnabled>
+  <RV2Upgrade_EnemyImpactChance>生成概率</RV2Upgrade_EnemyImpactChance>
+  <RV2Upgrade_EnemyImpactLevelRange>冲击缓解等级范围</RV2Upgrade_EnemyImpactLevelRange>
+  <RV2Upgrade_EnemyImpactEndoChance>猎物同派系（endo）概率</RV2Upgrade_EnemyImpactEndoChance>
+  <RV2Upgrade_EnemyImpactEndoChanceHint>否则猎物来自与捕食者敌对的派系。</RV2Upgrade_EnemyImpactEndoChanceHint>
+  <RV2Upgrade_EnemyImpactPreyCount>体内猎物数量范围</RV2Upgrade_EnemyImpactPreyCount>
+  <RV2Upgrade_EnemyImpactFactions>允许的捕食者派系 defName（空=全部）</RV2Upgrade_EnemyImpactFactions>
+  <RV2Upgrade_EnemyImpactFactionsHint>逗号分隔的 FactionDef defName，例如 Pirate,OutlanderCivil。留空表示所有非玩家派系。</RV2Upgrade_EnemyImpactFactionsHint>
+  <RV2Upgrade_ApplyFactionList>应用派系列表</RV2Upgrade_ApplyFactionList>
+
+
+  <RV2Upgrade_ImpactMitigationSection>冲击缓解</RV2Upgrade_ImpactMitigationSection>
+  <RV2Upgrade_ImpactMaxReduction>减免上限（承伤与抑止）</RV2Upgrade_ImpactMaxReduction>
+  <RV2Upgrade_ImpactStunScale>抑止时间减免倍率</RV2Upgrade_ImpactStunScale>
+  <RV2Upgrade_ImpactStunScaleHint>1 = 抑止时间按与承伤相同的比例缩短。0 = 不影响抑止。</RV2Upgrade_ImpactStunScaleHint>
+  <RV2Upgrade_EnemyImpactRaidMult>袭击点倍率</RV2Upgrade_EnemyImpactRaidMult>
+  <RV2Upgrade_EnemyImpactRaidMultHint>带冲击缓解的敌人按 combatPower×此倍率占用袭击预算（多出的点数通过移除其他单位补齐）。</RV2Upgrade_EnemyImpactRaidMultHint>
+
+
+  <!-- 加载界面 / 游戏提示 -->
+  <RV2UpgradeTip_Overview>RimVore2-Upgrade：捕食者完成致命吞噬目标（Reform 除外）后获得升级点；类人猎物额外给予潜力点。在角色面板的 Vore 页签中查看并花费。</RV2UpgradeTip_Overview>
+  <RV2UpgradeTip_UpgradePoints>升级点 = 猎物体型 × 升级点倍率（默认 1）。类人猎物再 × 人型倍率（默认 3）。所有倍率可在模组设置中调整。</RV2UpgradeTip_UpgradePoints>
+  <RV2UpgradeTip_Potential>潜力点来自类人猎物（原版人类、外星人框架种族，以及设置中填写的种族）。默认潜力倍率 1。用于解锁吞噬路径/目标与特长。</RV2UpgradeTip_Potential>
+  <RV2UpgradeTip_VoreTab>打开殖民者的 Vore 页签可查看当前升级点与潜力点，并进入属性升级、等级池（Quirk 解锁）与特长购买界面。</RV2UpgradeTip_VoreTab>
+  <RV2UpgradeTip_StatUpgrades>属性升级可永久提升移速、近战、护甲、携带、抗毒/抗火等。每级消耗升级点。启用 Combat Extended 时护甲与携带会自动切换为 CE 数值。</RV2UpgradeTip_StatUpgrades>
+  <RV2UpgradeTip_Immune>抗毒升满可完全免疫毒素积蓄与有毒环境。抗火升满可免疫火焰/灼烧伤害，并大幅降低易燃性。</RV2UpgradeTip_Immune>
+  <RV2UpgradeTip_LevelPools>等级池通过解锁 Quirk 开启吞噬路径与目标。类型：平行（可自由切换）、增添（可叠加）、分级（只能相邻升降）。花费在 XML 中按级定义。</RV2UpgradeTip_LevelPools>
+  <RV2UpgradeTip_Impact>冲击缓解（花潜力购买）按「猎物体型总和 ÷ 捕食者体型 × 等级系数」减免承伤，有上限（默认 75%）。同时按相同比例缩短眩晕/抑止时间。</RV2UpgradeTip_Impact>
+  <RV2UpgradeTip_Specialties>特长消耗潜力点：基因提取、灵能提取、拓展肠道、修复腺体、远程吞噬（需 Tail Addon）等。部分仅在对应 DLC/模组开启时出现。</RV2UpgradeTip_Specialties>
+  <RV2UpgradeTip_PreyAbsorb>消化已有升级点/潜力点的猎物时，额外获得其点数的一部分（默认 20%，可调）。适合猎杀强力捕食者。</RV2UpgradeTip_PreyAbsorb>
+  <RV2UpgradeTip_Reform>Reform 会生成新 pawn。本模组会把原猎物的升级点、潜力、属性等级与特长复制到新个体，避免进度丢失。</RV2UpgradeTip_Reform>
+  <RV2UpgradeTip_EnemyImpact>部分敌方袭击者可能自带冲击缓解，且体内已有猎物，并占用更多袭击点。派系、概率与等级可在设置中配置。</RV2UpgradeTip_EnemyImpact>
+  <RV2UpgradeTip_Settings>升级/人型/潜力倍率、既有致命折算、猎物吸收比例、冲击上限、抑止倍率、敌方生成概率与袭击点倍率等，均可在 RimVore2-Upgrade 模组设置中用滑条调节。</RV2UpgradeTip_Settings>
+
 </LanguageData>

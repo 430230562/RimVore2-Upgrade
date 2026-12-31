@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <TipSetDef>
+    <defName>RV2Upgrade_Tips</defName>
+    <tips>
+
+      <li TKey="RV2UpgradeTip_Overview">RimVore2-Upgrade: after a predator finishes a fatal vore goal (except Reform), they gain upgrade points. Humanlike prey also grant potential points. Spend them from the Vore tab on the character card.</li>
+
+      <li TKey="RV2UpgradeTip_UpgradePoints">Upgrade points scale with prey body size × the upgrade-point multiplier (default 1). Humanlike prey use body size × upgrade multiplier × humanoid multiplier (default 3). Adjust all multipliers in the mod settings.</li>
+
+      <li TKey="RV2UpgradeTip_Potential">Potential points come from humanlike prey (vanilla humans, HAR races, and races listed in settings). Default potential multiplier is 1. Use potential to unlock vore enablers and specialty powers.</li>
+
+      <li TKey="RV2UpgradeTip_VoreTab">Open a colonist's Vore tab to see current upgrade points and potential. Buttons there open stat upgrades, level pools (Quirk unlocks), and specialty purchases.</li>
+
+      <li TKey="RV2UpgradeTip_StatUpgrades">Stat upgrades permanently boost move speed, melee, armor, carrying capacity, toxic/fire resistance, and more. Costs upgrade points per level. Armor and carry stats auto-adapt when Combat Extended is active.</li>
+
+      <li TKey="RV2UpgradeTip_Immune">Maxed toxic resistance grants full immunity to toxin buildup and toxic environments. Maxed fire resistance nullifies flame/burn damage and greatly reduces flammability.</li>
+
+      <li TKey="RV2UpgradeTip_LevelPools">Level pools unlock Quirks that enable vore paths and goals. Pool types: Parallel (switch freely), Additive (add ranks), Graded (step up/down neighbors only). Costs are defined per level in XML.</li>
+
+      <li TKey="RV2UpgradeTip_Impact">Impact mitigation (bought with potential) reduces incoming damage based on total prey body size ÷ predator body size × tier factor, capped by settings (default 75%). It also shortens stun duration by the same proportion.</li>
+
+      <li TKey="RV2UpgradeTip_Specialties">Specialties cost potential: gene extraction, psylink extraction, expanded gut, repair gland, remote vore (with Tail Addon), and more. Some only appear when the matching DLC or mod is loaded.</li>
+
+      <li TKey="RV2UpgradeTip_PreyAbsorb">Digesting a prey who already had upgrade/potential points grants a fraction of those points (default 20%, adjustable). Useful when prey were strong predators themselves.</li>
+
+      <li TKey="RV2UpgradeTip_Reform">Reform creates a new pawn. This mod copies upgrade points, potential, stat levels, and specialties from the old prey to the reformed pawn so progress is not lost.</li>
+
+      <li TKey="RV2UpgradeTip_EnemyImpact">Some enemy raiders can spawn with impact mitigation and prey already inside them. They cost more raid points. Faction list, chance, and levels are configurable in settings.</li>
+
+      <li TKey="RV2UpgradeTip_Settings">All major numbers—point multipliers, prior-fatal factor, absorb rate, impact cap, stun scale, enemy spawn chance, raid-cost multiplier—are sliders in the RimVore2-Upgrade mod options.</li>
+
+    </tips>
+  </TipSetDef>
+
+</Defs>

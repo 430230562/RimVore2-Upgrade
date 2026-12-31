@@ -7,7 +7,7 @@ namespace RimVore2Upgrade
     {
         public override bool Visible => false;
 
-        public float GetStatOffset(StatDef stat)
+        public override float GetStatOffset(StatDef stat)
         {
             float offset = StatUpgradeUtility.GetOffset(pawn, stat);
 

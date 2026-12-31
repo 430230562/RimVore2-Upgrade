@@ -68,4 +68,84 @@ Prey size sum: {3}  |  Pred size: {4}  |  Live offset: {5}</RV2Upgrade_ImpactBlo
   <RV2Upgrade_NotPathGoalEnabler>Only path/goal enablers can be unlocked here.</RV2Upgrade_NotPathGoalEnabler>
   <RV2Upgrade_SectionSpecialty>Specialty (potential)</RV2Upgrade_SectionSpecialty>
   <RV2Upgrade_SectionUpgrade>Upgrades (upgrade points)</RV2Upgrade_SectionUpgrade>
+
+  <RV2Upgrade_GeneExtractionTitle>Gene extraction</RV2Upgrade_GeneExtractionTitle>
+  <RV2Upgrade_GeneExtractionDesc>Cost 8 potential. Digesting a humanoid drops a genepack with 1–2 of their genes (Biotech).</RV2Upgrade_GeneExtractionDesc>
+  <RV2Upgrade_PsyExtractionTitle>Psylink extraction</RV2Upgrade_PsyExtractionTitle>
+  <RV2Upgrade_PsyExtractionDesc>Cost 10 potential. Digesting a psylinked creature: 50% chance to drop a vanilla Psylink neuroformer (Royalty).</RV2Upgrade_PsyExtractionDesc>
+  <RV2Upgrade_ExpandedGutBlock>Expanded gut  Lv {0}/{1}  (+{2}% food capacity)</RV2Upgrade_ExpandedGutBlock>
+  <RV2Upgrade_SpecialtyOwned>Already unlocked.</RV2Upgrade_SpecialtyOwned>
+  <RV2Upgrade_GeneExtractionBought>{0} unlocked gene extraction.</RV2Upgrade_GeneExtractionBought>
+  <RV2Upgrade_PsyExtractionBought>{0} unlocked psylink extraction.</RV2Upgrade_PsyExtractionBought>
+  <RV2Upgrade_ExpandedGutBought>{0} expanded gut to Lv {1} (+{2}% food capacity).</RV2Upgrade_ExpandedGutBought>
+  <RV2Upgrade_ExpandedGutMax>Expanded gut is already at max level.</RV2Upgrade_ExpandedGutMax>
+  <RV2Upgrade_GenePackDropped>{0} extracted a genepack from {1}.</RV2Upgrade_GenePackDropped>
+  <RV2Upgrade_PsylinkItemDropped>{0} recovered a Psylink neuroformer from {1}.</RV2Upgrade_PsylinkItemDropped>
+  <RV2Upgrade_PsylinkGained>{0} absorbed psylink energy from {1} (+1 psylink).</RV2Upgrade_PsylinkGained>
+  <RV2Upgrade_PsylinkFailed>{0} failed to stabilize the psylink residue.</RV2Upgrade_PsylinkFailed>
+
+
+  <RV2Upgrade_RepairGlandTitle>Repair gland</RV2Upgrade_RepairGlandTitle>
+  <RV2Upgrade_RepairGlandDesc>Cost 8 potential. Requires Spotless digestion. After digestion, apparel and weapons are restored to full HP and corpse-taint is removed.</RV2Upgrade_RepairGlandDesc>
+  <RV2Upgrade_NeedSpotless>Requires the Spotless digestion quirk (ItemDamage_Spotless).</RV2Upgrade_NeedSpotless>
+  <RV2Upgrade_RepairGlandBought>{0} unlocked the repair gland.</RV2Upgrade_RepairGlandBought>
+  <RV2Upgrade_RepairGlandTriggered>{0}'s repair gland restored prey gear to full condition.</RV2Upgrade_RepairGlandTriggered>
+
+
+  <RV2Upgrade_PriorFatalFactor>Prior fatal-prey point factor (RV2World)</RV2Upgrade_PriorFatalFactor>
+  <RV2Upgrade_PriorFatalFactorHint>When RV2World generates a pawn with a fatal human-prey counter, each counted prey grants this fraction of a BodySize-1 humanoid reward (upgrade + potential).</RV2Upgrade_PriorFatalFactorHint>
+
+
+  <RV2Upgrade_PreyAbsorbFactor>Prey points absorb factor</RV2Upgrade_PreyAbsorbFactor>
+  <RV2Upgrade_PreyAbsorbFactorHint>When fatally digesting a prey that already has upgrade/potential points, gain this fraction of the prey's points (default 0.2). Independent of body-size formula.</RV2Upgrade_PreyAbsorbFactorHint>
+  <RV2Upgrade_GainedPointsWithAbsorb>{0} gained {1} upgrade / {2} potential (including {3} / {4} absorbed from prey).</RV2Upgrade_GainedPointsWithAbsorb>
+
+
+  <RV2Upgrade_RemoteVoreTitle>Remote vore (Magic Tail)</RV2Upgrade_RemoteVoreTitle>
+  <RV2Upgrade_RemoteVoreDesc>Cost 12 potential. Requires the Tail Addon mod. Permanently unlocks the remote swallow ability (same as Magic Tail) without needing the equipment.</RV2Upgrade_RemoteVoreDesc>
+  <RV2Upgrade_NeedTailAddon>Requires the RV2 Tail Addon (kayurin.RV2SkipJavelin) to be active.</RV2Upgrade_NeedTailAddon>
+  <RV2Upgrade_RemoteVoreBought>{0} unlocked remote vore.</RV2Upgrade_RemoteVoreBought>
+
+
+  <RV2Upgrade_RemoteVoreMultiTitle>Nine-tailed remote vore</RV2Upgrade_RemoteVoreMultiTitle>
+  <RV2Upgrade_RemoteVoreMultiDesc>Cost 12 potential. Requires Remote vore first. Unlocks the area remote swallow (same as Nine-Tailed Magic Tail).</RV2Upgrade_RemoteVoreMultiDesc>
+  <RV2Upgrade_NeedRemoteVoreFirst>Unlock Remote vore first.</RV2Upgrade_NeedRemoteVoreFirst>
+  <RV2Upgrade_RemoteVoreMultiBought>{0} unlocked nine-tailed remote vore.</RV2Upgrade_RemoteVoreMultiBought>
+
+
+  <RV2Upgrade_EnemyImpactSection>Enemy Impact Mitigation spawn</RV2Upgrade_EnemyImpactSection>
+  <RV2Upgrade_EnemyImpactEnabled>Enable enemy impact-mitigation predators</RV2Upgrade_EnemyImpactEnabled>
+  <RV2Upgrade_EnemyImpactChance>Spawn chance</RV2Upgrade_EnemyImpactChance>
+  <RV2Upgrade_EnemyImpactLevelRange>Impact mitigation level range</RV2Upgrade_EnemyImpactLevelRange>
+  <RV2Upgrade_EnemyImpactEndoChance>Chance prey is same faction (endo)</RV2Upgrade_EnemyImpactEndoChance>
+  <RV2Upgrade_EnemyImpactEndoChanceHint>Otherwise prey is from a faction hostile to the predator.</RV2Upgrade_EnemyImpactEndoChanceHint>
+  <RV2Upgrade_EnemyImpactPreyCount>Prey count range</RV2Upgrade_EnemyImpactPreyCount>
+  <RV2Upgrade_EnemyImpactFactions>Allowed predator faction defNames (empty = all)</RV2Upgrade_EnemyImpactFactions>
+  <RV2Upgrade_EnemyImpactFactionsHint>Comma-separated FactionDef defNames, e.g. Pirate,OutlanderCivil. Empty list allows every non-player faction.</RV2Upgrade_EnemyImpactFactionsHint>
+  <RV2Upgrade_ApplyFactionList>Apply faction list</RV2Upgrade_ApplyFactionList>
+
+
+  <RV2Upgrade_ImpactMitigationSection>Impact mitigation</RV2Upgrade_ImpactMitigationSection>
+  <RV2Upgrade_ImpactMaxReduction>Max reduction (damage & stun)</RV2Upgrade_ImpactMaxReduction>
+  <RV2Upgrade_ImpactStunScale>Stun reduction scale</RV2Upgrade_ImpactStunScale>
+  <RV2Upgrade_ImpactStunScaleHint>1 = stun shortened by the same % as damage. 0 = stun unaffected.</RV2Upgrade_ImpactStunScaleHint>
+  <RV2Upgrade_EnemyImpactRaidMult>Raid points multiplier</RV2Upgrade_EnemyImpactRaidMult>
+  <RV2Upgrade_EnemyImpactRaidMultHint>Enemies with impact mitigation cost this × combatPower in raid budget (extra filled by removing other pawns).</RV2Upgrade_EnemyImpactRaidMultHint>
+
+
+  <!-- Loading / gameplay tips (TKey from TipSetDef) -->
+  <RV2UpgradeTip_Overview>RimVore2-Upgrade: after a predator finishes a fatal vore goal (except Reform), they gain upgrade points. Humanlike prey also grant potential points. Spend them from the Vore tab on the character card.</RV2UpgradeTip_Overview>
+  <RV2UpgradeTip_UpgradePoints>Upgrade points scale with prey body size × the upgrade-point multiplier (default 1). Humanlike prey use body size × upgrade multiplier × humanoid multiplier (default 3). Adjust all multipliers in the mod settings.</RV2UpgradeTip_UpgradePoints>
+  <RV2UpgradeTip_Potential>Potential points come from humanlike prey (vanilla humans, HAR races, and races listed in settings). Default potential multiplier is 1. Use potential to unlock vore enablers and specialty powers.</RV2UpgradeTip_Potential>
+  <RV2UpgradeTip_VoreTab>Open a colonist's Vore tab to see current upgrade points and potential. Buttons there open stat upgrades, level pools (Quirk unlocks), and specialty purchases.</RV2UpgradeTip_VoreTab>
+  <RV2UpgradeTip_StatUpgrades>Stat upgrades permanently boost move speed, melee, armor, carrying capacity, toxic/fire resistance, and more. Costs upgrade points per level. Armor and carry stats auto-adapt when Combat Extended is active.</RV2UpgradeTip_StatUpgrades>
+  <RV2UpgradeTip_Immune>Maxed toxic resistance grants full immunity to toxin buildup and toxic environments. Maxed fire resistance nullifies flame/burn damage and greatly reduces flammability.</RV2UpgradeTip_Immune>
+  <RV2UpgradeTip_LevelPools>Level pools unlock Quirks that enable vore paths and goals. Pool types: Parallel (switch freely), Additive (add ranks), Graded (step up/down neighbors only). Costs are defined per level in XML.</RV2UpgradeTip_LevelPools>
+  <RV2UpgradeTip_Impact>Impact mitigation (bought with potential) reduces incoming damage based on total prey body size ÷ predator body size × tier factor, capped by settings (default 75%). It also shortens stun duration by the same proportion.</RV2UpgradeTip_Impact>
+  <RV2UpgradeTip_Specialties>Specialties cost potential: gene extraction, psylink extraction, expanded gut, repair gland, remote vore (with Tail Addon), and more. Some only appear when the matching DLC or mod is loaded.</RV2UpgradeTip_Specialties>
+  <RV2UpgradeTip_PreyAbsorb>Digesting a prey who already had upgrade/potential points grants a fraction of those points (default 20%, adjustable). Useful when prey were strong predators themselves.</RV2UpgradeTip_PreyAbsorb>
+  <RV2UpgradeTip_Reform>Reform creates a new pawn. This mod copies upgrade points, potential, stat levels, and specialties from the old prey to the reformed pawn so progress is not lost.</RV2UpgradeTip_Reform>
+  <RV2UpgradeTip_EnemyImpact>Some enemy raiders can spawn with impact mitigation and prey already inside them. They cost more raid points. Faction list, chance, and levels are configurable in settings.</RV2UpgradeTip_EnemyImpact>
+  <RV2UpgradeTip_Settings>All major numbers—point multipliers, prior-fatal factor, absorb rate, impact cap, stun scale, enemy spawn chance, raid-cost multiplier—are sliders in the RimVore2-Upgrade mod options.</RV2UpgradeTip_Settings>
+
 </LanguageData>

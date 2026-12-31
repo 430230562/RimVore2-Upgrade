@@ -10,8 +10,30 @@ namespace RimVore2Upgrade
 
         public Dictionary<string, int> statUpgradeLevels = new Dictionary<string, int>();
 
-        /// <summary>冲击缓解等级 0–3</summary>
         public int impactMitigationLevel;
+
+        /// <summary>基因提取（一次性）</summary>
+        public bool geneExtraction;
+
+        /// <summary>灵能提取（一次性）</summary>
+        public bool psyExtraction;
+
+        /// <summary>拓展肠道 0–5，每级 +25% 食物需求上限</summary>
+        public int expandedGutLevel;
+
+        /// <summary>修复腺体：吞噬后衣物/装备满耐久并去污</summary>
+        public bool repairGland;
+
+        /// <summary>已根据 RV2World 生成时的致命计数发放过点数</summary>
+        public bool priorFatalPointsGranted;
+
+        /// <summary>Tail Addon：永久远程吞噬（魔法尾巴能力）</summary>
+        public bool remoteVore;
+
+        /// <summary>Tail Addon：九尾范围远程吞噬（需已有 remoteVore）</summary>
+        public bool remoteVoreMulti;
+
+        public const int ExpandedGutMax = 5;
 
         public void ExposeData()
         {
@@ -19,10 +41,19 @@ namespace RimVore2Upgrade
             Scribe_Values.Look(ref potential, "potential", 0f);
             Scribe_Collections.Look(ref statUpgradeLevels, "statUpgradeLevels", LookMode.Value, LookMode.Value);
             Scribe_Values.Look(ref impactMitigationLevel, "impactMitigationLevel", 0);
+            Scribe_Values.Look(ref geneExtraction, "geneExtraction", false);
+            Scribe_Values.Look(ref psyExtraction, "psyExtraction", false);
+            Scribe_Values.Look(ref expandedGutLevel, "expandedGutLevel", 0);
+            Scribe_Values.Look(ref repairGland, "repairGland", false);
+            Scribe_Values.Look(ref priorFatalPointsGranted, "priorFatalPointsGranted", false);
+            Scribe_Values.Look(ref remoteVore, "remoteVore", false);
+            Scribe_Values.Look(ref remoteVoreMulti, "remoteVoreMulti", false);
             if (statUpgradeLevels == null)
                 statUpgradeLevels = new Dictionary<string, int>();
             if (impactMitigationLevel < 0) impactMitigationLevel = 0;
             if (impactMitigationLevel > 3) impactMitigationLevel = 3;
+            if (expandedGutLevel < 0) expandedGutLevel = 0;
+            if (expandedGutLevel > ExpandedGutMax) expandedGutLevel = ExpandedGutMax;
         }
 
         public void AddUpgradePoints(float amount)

@@ -3,19 +3,28 @@
   <name>RimVore-2 Upgrade</name>
   <author>Grok</author>
   <packageId>Grok.RimVore2.Upgrade</packageId>
-  <modVersion IgnoreIfNoMatchingField="True">0.6.1</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">0.7.6</modVersion>
   <supportedVersions>
     <li>1.5</li>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
-  <description>Core progression for RimVore-2: predators gain Upgrade Points (and Potential for humanoids) when completing fatal vore goals (excluding Reform).
+  <description>Progression system for RimVore-2.
 
-Gain formula:
-- Animal / Mechanoid / Entity: BodySize × UpgradePointMultiplier
-- Humanoid: BodySize × UpgradePointMultiplier × HumanoidMultiplier, plus PotentialMultiplier Potential
+【升级点 / 潜力】
+完成致命吞噬目标（不含 Reform）后获得点数。
+- 动物/机械/异常：体型 × 升级点倍率
+- 类人：体型 × 升级点倍率 × 类人倍率，并获得潜力
+倍率可在设置中用滑条调整。
 
-Multipliers adjustable in mod settings (sliders).
-Humanoid list is extensible (Humanlike races + optional extra race defNames).</description>
+【猎物点数吸收】致命消化带点数的猎物时，额外获得其升级点/潜力的可调比例（默认 0.2）。
+
+【RV2World 兼容】
+若角色生成时带有致命人类猎物计数，按计数 × 生成倍率给予部分升级点与潜力。
+
+【特长】远程吞噬 / 九尾范围（需 Tail Addon，各 12 潜力）；冲击缓解、基因提取、灵能提取、修复腺体、拓展肠道
+【界面】角色卡 / Vore 页签；解锁路径、等级池、属性升级
+XML 可扩展：LevelPoolDef、StatUpgradeDef。</description>
   <modDependencies>
     <li>
       <packageId>brrainz.harmony</packageId>
@@ -31,5 +40,7 @@ Humanoid list is extensible (Humanlike races + optional extra race defNames).</d
   <loadAfter>
     <li>brrainz.harmony</li>
     <li>Nabber.RimVore2</li>
+    <li>taishi0.RimworldSampleMod</li>
+    <li>kayurin.RV2SkipJavelin</li>
   </loadAfter>
 </ModMetaData>

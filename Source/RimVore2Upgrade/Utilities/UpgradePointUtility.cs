@@ -57,19 +57,60 @@ namespace RimVore2Upgrade
             if (potentialGain > 0f)
                 data.AddPotential(potentialGain);
 
+            // Absorb a fraction of the prey's existing upgrade / potential points
+            float absorbUp = 0f;
+            float absorbPot = 0f;
+            float absorbFactor = settings.preyPointsAbsorbFactor;
+            if (absorbFactor > 0f)
+            {
+                var preyData = comp.TryGet(prey);
+                if (preyData != null)
+                {
+                    if (preyData.upgradePoints > 0f)
+                    {
+                        absorbUp = preyData.upgradePoints * absorbFactor;
+                        data.AddUpgradePoints(absorbUp);
+                    }
+                    if (preyData.potential > 0f)
+                    {
+                        absorbPot = preyData.potential * absorbFactor;
+                        data.AddPotential(absorbPot);
+                    }
+                }
+            }
+
+            float totalUp = upgradeGain + absorbUp;
+            float totalPot = potentialGain + absorbPot;
+
             if (Prefs.DevMode)
             {
-                Log.Message($"[RV2-Upgrade] {predator.LabelShort} gained {upgradeGain:F2} upgrade pts" +
-                            (potentialGain > 0f ? $" + {potentialGain:F2} potential" : "") +
-                            $" from fatal goal {goal.defName} on {prey.LabelShort} (BodySize={bodySize:F2}, humanoid={HumanoidUtility.IsHumanoid(prey)})");
+                Log.Message($"[RV2-Upgrade] {predator.LabelShort} gained {totalUp:F2} upgrade pts" +
+                            (totalPot > 0f ? $" + {totalPot:F2} potential" : "") +
+                            $" from fatal goal {goal.defName} on {prey.LabelShort}" +
+                            $" (base={upgradeGain:F2}/{potentialGain:F2}, absorb={absorbUp:F2}/{absorbPot:F2}, factor={absorbFactor:F2})");
             }
+
+            SpecialtyUtility.TryExtractOnFatalDigest(predator, prey, goal);
 
             if (predator.Faction == Faction.OfPlayer)
             {
-                string msg = "RV2Upgrade_GainedPoints".Translate(
-                    predator.LabelShort,
-                    upgradeGain.ToString("F1"),
-                    potentialGain.ToString("F1"));
+                string msg;
+                if (absorbUp > 0.01f || absorbPot > 0.01f)
+                {
+                    msg = "RV2Upgrade_GainedPointsWithAbsorb".Translate(
+                        predator.LabelShort,
+                        totalUp.ToString("F1"),
+                        totalPot.ToString("F1"),
+                        absorbUp.ToString("F1"),
+                        absorbPot.ToString("F1"));
+                }
+                else
+                {
+                    msg = "RV2Upgrade_GainedPoints".Translate(
+                        predator.LabelShort,
+                        totalUp.ToString("F1"),
+                        totalPot.ToString("F1"));
+                }
                 Messages.Message(msg, predator, MessageTypeDefOf.PositiveEvent, historical: false);
             }
         }
