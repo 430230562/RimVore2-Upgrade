@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RimVore2Upgrade")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a4b461c08cb53d318a82e258346e585062048570")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0a466a45b2b3bc49dac0429745da562874209407")]
 [assembly: System.Reflection.AssemblyProductAttribute("RimVore2Upgrade")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RimVore2Upgrade")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

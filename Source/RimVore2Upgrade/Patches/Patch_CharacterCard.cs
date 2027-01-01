@@ -15,7 +15,7 @@ namespace RimVore2Upgrade
     {
         static MethodBase TargetMethod()
         {
-            foreach (var m in AccessTools.GetDeclaredMethods(typeof(RimWorld.CharacterCardUtility)))
+            foreach (MethodInfo m in AccessTools.GetDeclaredMethods(typeof(RimWorld.CharacterCardUtility)))
             {
                 if (m.Name != "DrawCharacterCard") continue;
                 var ps = m.GetParameters();

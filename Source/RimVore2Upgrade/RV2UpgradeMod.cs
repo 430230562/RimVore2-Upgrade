@@ -1,3 +1,4 @@
+using System.Reflection;
 using HarmonyLib;
 using UnityEngine;
 using Verse;
@@ -14,7 +15,7 @@ namespace RimVore2Upgrade
             Mod = this;
             Settings = GetSettings<RV2UpgradeSettings>();
             var harmony = new Harmony("Grok.RimVore2.Upgrade");
-            harmony.PatchAll();
+            harmony.PatchAll(Assembly.GetExecutingAssembly());
             Log.Message("[RV2-Upgrade] Loaded. Fatal-goal upgrade point core active.");
         }
 
