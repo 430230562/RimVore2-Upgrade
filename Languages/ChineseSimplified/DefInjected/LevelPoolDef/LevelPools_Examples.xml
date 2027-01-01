@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <RV2Upgrade_DigestionStrength.label>消化强度</RV2Upgrade_DigestionStrength.label>
+  <RV2Upgrade_DigestionStrength.description>消化强度怪癖的分级池。升级花费目标等级费用；降级花费 1 升级点。</RV2Upgrade_DigestionStrength.description>
+
+  <RV2Upgrade_DietAnimalsAttitude.label>动物猎物态度</RV2Upgrade_DietAnimalsAttitude.label>
+  <RV2Upgrade_DietAnimalsAttitude.description>平行池。可切换到任意等级，花费始终为目标等级费用。</RV2Upgrade_DietAnimalsAttitude.description>
+
+  <RV2Upgrade_GoalEnablers.label>目标解锁</RV2Upgrade_GoalEnablers.label>
+  <RV2Upgrade_GoalEnablers.description>增添池。可添加缺少的目标 Enabler；删除花费 1 升级点。</RV2Upgrade_GoalEnablers.description>
+
+</LanguageData>
