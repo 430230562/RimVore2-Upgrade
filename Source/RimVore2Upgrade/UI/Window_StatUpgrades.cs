@@ -10,8 +10,15 @@ namespace RimVore2Upgrade
     {
         private readonly Pawn pawn;
         private Vector2 scrollPos;
+        private Vector2 specialtyScrollPos;
 
-        public override Vector2 InitialSize => new Vector2(520f, 620f);
+        private const float SpecialtyMaxHeight = 190f;
+        private const float SpecialtyImpactRowHeight = 66f;
+        private const float SpecialtyToggleRowHeight = 44f;
+        private const float SpecialtyGutRowHeight = 26f;
+        private const float SpecialtyRowGap = 4f;
+
+        public override Vector2 InitialSize => new Vector2(520f, 640f);
 
         public Window_StatUpgrades(Pawn pawn)
         {
@@ -41,68 +48,7 @@ namespace RimVore2Upgrade
 
             // ===== 特长 =====
             y = DrawSectionHeader(inRect.x, y, inRect.width, "RV2Upgrade_SectionSpecialty".Translate());
-
-            // Impact mitigation
-            y = DrawImpactRow(inRect, y, data, ref pot);
-
-            // Gene extraction
-            y = DrawToggleSpecialty(inRect, y, "RV2Upgrade_GeneExtractionTitle".Translate(),
-                "RV2Upgrade_GeneExtractionDesc".Translate(),
-                data?.geneExtraction == true, SpecialtyUtility.GeneExtractionCost, pot,
-                () => SpecialtyUtility.TryBuyGeneExtraction(pawn, out string r) ? null : r);
-
-            // Psy extraction
-            y = DrawToggleSpecialty(inRect, y, "RV2Upgrade_PsyExtractionTitle".Translate(),
-                "RV2Upgrade_PsyExtractionDesc".Translate(),
-                data?.psyExtraction == true, SpecialtyUtility.PsyExtractionCost, pot,
-                () => SpecialtyUtility.TryBuyPsyExtraction(pawn, out string r) ? null : r);
-
-            // Repair gland (requires ItemDamage_Spotless)
-            y = DrawToggleSpecialty(inRect, y, "RV2Upgrade_RepairGlandTitle".Translate(),
-                "RV2Upgrade_RepairGlandDesc".Translate(),
-                data?.repairGland == true, SpecialtyUtility.RepairGlandCost, pot,
-                () => SpecialtyUtility.TryBuyRepairGland(pawn, out string r) ? null : r);
-
-            // Remote vore (Tail Addon only)
-            if (SpecialtyUtility.TailAddonLoaded)
-            {
-                y = DrawToggleSpecialty(inRect, y, "RV2Upgrade_RemoteVoreTitle".Translate(),
-                    "RV2Upgrade_RemoteVoreDesc".Translate(),
-                    data?.remoteVore == true, SpecialtyUtility.RemoteVoreCost, pot,
-                    () => SpecialtyUtility.TryBuyRemoteVore(pawn, out string r) ? null : r);
-
-                // Nine-tail multi: only after single remote vore
-                y = DrawToggleSpecialty(inRect, y, "RV2Upgrade_RemoteVoreMultiTitle".Translate(),
-                    "RV2Upgrade_RemoteVoreMultiDesc".Translate(),
-                    data?.remoteVoreMulti == true, SpecialtyUtility.RemoteVoreMultiCost, pot,
-                    () => SpecialtyUtility.TryBuyRemoteVoreMulti(pawn, out string r) ? null : r,
-                    extraRequirement: data?.remoteVore == true);
-            }
-
-            // Expanded gut
-            int gutLv = data?.expandedGutLevel ?? 0;
-            {
-                Rect box = new Rect(inRect.x, y, inRect.width, 48f);
-                Widgets.DrawMenuSection(box);
-                Widgets.Label(new Rect(box.x + 6f, box.y + 4f, box.width - 100f, 40f),
-                    "RV2Upgrade_ExpandedGutBlock".Translate(gutLv.ToString(), UpgradePawnData.ExpandedGutMax.ToString(), (gutLv * 25).ToString()));
-                if (gutLv < UpgradePawnData.ExpandedGutMax)
-                {
-                    float cost = SpecialtyUtility.ExpandedGutCostPerLevel;
-                    bool can = pot >= cost;
-                    if (!can) GUI.color = Color.gray;
-                    if (Widgets.ButtonText(new Rect(box.xMax - 90f, box.y + 10f, 80f, 28f),
-                            "RV2Upgrade_StatBuy".Translate() + $" ({cost:0})") && can)
-                    {
-                        if (!SpecialtyUtility.TryBuyExpandedGut(pawn, out string reason) && !reason.NullOrEmpty())
-                            Messages.Message(reason, MessageTypeDefOf.RejectInput, false);
-                    }
-                    GUI.color = Color.white;
-                }
-                else
-                    Widgets.Label(new Rect(box.xMax - 90f, box.y + 12f, 80f, 28f), "RV2Upgrade_LevelCurrent".Translate());
-                y += 54f;
-            }
+            y = DrawSpecialtySection(inRect, y, data, ref pot);
 
             data = UpgradeGameComponent.Active?.TryGet(pawn);
             pot = data?.potential ?? 0f;
@@ -158,12 +104,73 @@ namespace RimVore2Upgrade
             Widgets.EndScrollView();
         }
 
-        float DrawImpactRow(Rect inRect, float y, UpgradePawnData data, ref float pot)
+        float DrawSpecialtySection(Rect inRect, float y, UpgradePawnData data, ref float pot)
+        {
+            bool hasRemoteVore = SpecialtyUtility.TailAddonLoaded;
+            int toggleCount = hasRemoteVore ? 5 : 3;
+            float contentHeight = SpecialtyImpactRowHeight + SpecialtyRowGap
+                + toggleCount * (SpecialtyToggleRowHeight + SpecialtyRowGap)
+                + SpecialtyGutRowHeight;
+
+            Rect area = new Rect(inRect.x, y, inRect.width, Mathf.Min(contentHeight, SpecialtyMaxHeight));
+            Rect view = new Rect(0f, 0f, area.width - 20f, contentHeight);
+
+            Widgets.BeginScrollView(area, ref specialtyScrollPos, view);
+            float rowY = 0f;
+
+            // Impact mitigation
+            rowY = DrawImpactRow(new Rect(0f, rowY, view.width, SpecialtyImpactRowHeight), data, ref pot) + SpecialtyRowGap;
+
+            // Gene extraction
+            rowY = DrawToggleSpecialty(new Rect(0f, rowY, view.width, SpecialtyToggleRowHeight),
+                "RV2Upgrade_GeneExtractionTitle".Translate(),
+                "RV2Upgrade_GeneExtractionDesc".Translate(),
+                data?.geneExtraction == true, SpecialtyUtility.GeneExtractionCost, pot,
+                () => SpecialtyUtility.TryBuyGeneExtraction(pawn, out string r) ? null : r) + SpecialtyRowGap;
+
+            // Psy extraction
+            rowY = DrawToggleSpecialty(new Rect(0f, rowY, view.width, SpecialtyToggleRowHeight),
+                "RV2Upgrade_PsyExtractionTitle".Translate(),
+                "RV2Upgrade_PsyExtractionDesc".Translate(),
+                data?.psyExtraction == true, SpecialtyUtility.PsyExtractionCost, pot,
+                () => SpecialtyUtility.TryBuyPsyExtraction(pawn, out string r) ? null : r) + SpecialtyRowGap;
+
+            // Repair gland (requires ItemDamage_Spotless)
+            rowY = DrawToggleSpecialty(new Rect(0f, rowY, view.width, SpecialtyToggleRowHeight),
+                "RV2Upgrade_RepairGlandTitle".Translate(),
+                "RV2Upgrade_RepairGlandDesc".Translate(),
+                data?.repairGland == true, SpecialtyUtility.RepairGlandCost, pot,
+                () => SpecialtyUtility.TryBuyRepairGland(pawn, out string r) ? null : r) + SpecialtyRowGap;
+
+            // Remote vore (Tail Addon only)
+            if (hasRemoteVore)
+            {
+                rowY = DrawToggleSpecialty(new Rect(0f, rowY, view.width, SpecialtyToggleRowHeight),
+                    "RV2Upgrade_RemoteVoreTitle".Translate(),
+                    "RV2Upgrade_RemoteVoreDesc".Translate(),
+                    data?.remoteVore == true, SpecialtyUtility.RemoteVoreCost, pot,
+                    () => SpecialtyUtility.TryBuyRemoteVore(pawn, out string r) ? null : r) + SpecialtyRowGap;
+
+                // Nine-tail multi: only after single remote vore
+                rowY = DrawToggleSpecialty(new Rect(0f, rowY, view.width, SpecialtyToggleRowHeight),
+                    "RV2Upgrade_RemoteVoreMultiTitle".Translate(),
+                    "RV2Upgrade_RemoteVoreMultiDesc".Translate(),
+                    data?.remoteVoreMulti == true, SpecialtyUtility.RemoteVoreMultiCost, pot,
+                    () => SpecialtyUtility.TryBuyRemoteVoreMulti(pawn, out string r) ? null : r,
+                    extraRequirement: data?.remoteVore == true) + SpecialtyRowGap;
+            }
+
+            // Expanded gut
+            DrawExpandedGutRow(new Rect(0f, rowY, view.width, SpecialtyGutRowHeight), data, ref pot);
+
+            Widgets.EndScrollView();
+            return y + area.height + 4f;
+        }
+
+        float DrawImpactRow(Rect row, UpgradePawnData data, ref float pot)
         {
             int imLv = data?.impactMitigationLevel ?? 0;
-            Rect imBox = new Rect(inRect.x, y, inRect.width, 72f);
-            Widgets.DrawMenuSection(imBox);
-            Widgets.Label(new Rect(imBox.x + 6f, imBox.y + 4f, imBox.width - 100f, 64f),
+            Widgets.Label(new Rect(row.x, row.y, row.width - 95f, row.height),
                 "RV2Upgrade_ImpactBlock".Translate(
                     imLv.ToString(), ImpactMitigationUtility.MaxLevel.ToString(),
                     (ImpactMitigationUtility.FactorForLevel(imLv) * 100f).ToString("F0"),
@@ -175,7 +182,7 @@ namespace RimVore2Upgrade
                 float cost = ImpactMitigationUtility.CostForNextLevel(imLv);
                 bool can = pot >= cost;
                 if (!can) GUI.color = Color.gray;
-                if (Widgets.ButtonText(new Rect(imBox.xMax - 90f, imBox.y + 22f, 80f, 28f),
+                if (Widgets.ButtonText(new Rect(row.xMax - 90f, row.y + 16f, 85f, 26f),
                         "RV2Upgrade_StatBuy".Translate() + $" ({cost:0})") && can)
                 {
                     if (!ImpactMitigationUtility.TryBuyNextLevel(pawn, out string reason) && !reason.NullOrEmpty())
@@ -185,23 +192,45 @@ namespace RimVore2Upgrade
                 GUI.color = Color.white;
             }
             else
-                Widgets.Label(new Rect(imBox.xMax - 90f, imBox.y + 24f, 80f, 28f), "RV2Upgrade_LevelCurrent".Translate());
-            return y + 78f;
+                Widgets.Label(new Rect(row.xMax - 90f, row.y + 18f, 85f, 26f), "RV2Upgrade_LevelCurrent".Translate());
+            return row.yMax;
         }
 
-        float DrawToggleSpecialty(Rect inRect, float y, string title, string desc, bool owned, float cost, float pot,
+        float DrawExpandedGutRow(Rect row, UpgradePawnData data, ref float pot)
+        {
+            int gutLv = data?.expandedGutLevel ?? 0;
+            Widgets.Label(new Rect(row.x, row.y, row.width - 95f, row.height),
+                "RV2Upgrade_ExpandedGutBlock".Translate(gutLv.ToString(), UpgradePawnData.ExpandedGutMax.ToString(), (gutLv * 25).ToString()));
+            if (gutLv < UpgradePawnData.ExpandedGutMax)
+            {
+                float cost = SpecialtyUtility.ExpandedGutCostPerLevel;
+                bool can = pot >= cost;
+                if (!can) GUI.color = Color.gray;
+                if (Widgets.ButtonText(new Rect(row.xMax - 90f, row.y, 85f, 24f),
+                        "RV2Upgrade_StatBuy".Translate() + $" ({cost:0})") && can)
+                {
+                    if (!SpecialtyUtility.TryBuyExpandedGut(pawn, out string reason) && !reason.NullOrEmpty())
+                        Messages.Message(reason, MessageTypeDefOf.RejectInput, false);
+                    pot = UpgradeGameComponent.Active?.TryGet(pawn)?.potential ?? 0f;
+                }
+                GUI.color = Color.white;
+            }
+            else
+                Widgets.Label(new Rect(row.xMax - 90f, row.y, 85f, 24f), "RV2Upgrade_LevelCurrent".Translate());
+            return row.yMax;
+        }
+
+        float DrawToggleSpecialty(Rect row, string title, string desc, bool owned, float cost, float pot,
             System.Func<string> tryBuy, bool extraRequirement = true)
         {
-            Rect box = new Rect(inRect.x, y, inRect.width, 48f);
-            Widgets.DrawMenuSection(box);
-            Widgets.Label(new Rect(box.x + 6f, box.y + 4f, box.width - 100f, 40f), title + "\n" + desc);
+            Widgets.Label(new Rect(row.x, row.y, row.width - 95f, row.height), title + "\n" + desc);
             if (owned)
-                Widgets.Label(new Rect(box.xMax - 90f, box.y + 12f, 80f, 28f), "RV2Upgrade_LevelCurrent".Translate());
+                Widgets.Label(new Rect(row.xMax - 90f, row.y + 10f, 85f, 24f), "RV2Upgrade_LevelCurrent".Translate());
             else
             {
                 bool can = extraRequirement && pot >= cost;
                 if (!can) GUI.color = Color.gray;
-                if (Widgets.ButtonText(new Rect(box.xMax - 90f, box.y + 10f, 80f, 28f),
+                if (Widgets.ButtonText(new Rect(row.xMax - 90f, row.y + 8f, 85f, 26f),
                         "RV2Upgrade_StatBuy".Translate() + $" ({cost:0})") && can)
                 {
                     string reason = tryBuy();
@@ -210,7 +239,7 @@ namespace RimVore2Upgrade
                 }
                 GUI.color = Color.white;
             }
-            return y + 54f;
+            return row.yMax;
         }
 
         static float DrawSectionHeader(float x, float y, float width, string title)
