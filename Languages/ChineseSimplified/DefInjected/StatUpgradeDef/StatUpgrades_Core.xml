@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <RV2Upgrade_MoveSpeed.label>移动速度</RV2Upgrade_MoveSpeed.label>
+  <RV2Upgrade_MoveSpeed.description>提升基础移动速度。每级：+0.1 格/秒。</RV2Upgrade_MoveSpeed.description>
+
+  <RV2Upgrade_MeleeDamage.label>近战伤害</RV2Upgrade_MeleeDamage.label>
+  <RV2Upgrade_MeleeDamage.description>提升近战伤害系数。每级：近战伤害 +5%。</RV2Upgrade_MeleeDamage.description>
+
+  <RV2Upgrade_MeleeHitChance.label>近战命中率</RV2Upgrade_MeleeHitChance.label>
+  <RV2Upgrade_MeleeHitChance.description>提升近战命中率。每级：+2%。</RV2Upgrade_MeleeHitChance.description>
+
+  <RV2Upgrade_MeleeDodgeChance.label>近战闪避</RV2Upgrade_MeleeDodgeChance.label>
+  <RV2Upgrade_MeleeDodgeChance.description>提升近战闪避率。每级：+2%。</RV2Upgrade_MeleeDodgeChance.description>
+
+  <RV2Upgrade_WorkSpeedGlobal.label>全局工作速度</RV2Upgrade_WorkSpeedGlobal.label>
+  <RV2Upgrade_WorkSpeedGlobal.description>提升全局工作速度。每级：+3%。</RV2Upgrade_WorkSpeedGlobal.description>
+
+</LanguageData>

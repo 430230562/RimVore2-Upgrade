@@ -20,8 +20,7 @@
       <Private>false</Private>
     </Reference>
     <Reference Include="RimVore2">
-      <HintPath>..\..\..\rimvore-2-testing\1.6\Assemblies\RimVore2.dll</HintPath>
-      <Private>false</Private>
+      <HintPath>..\..\..\rimvore2-pardon-extend\_refernce\rimvore-2-master\1.7\Assemblies\RimVore2.dll</HintPath>
     </Reference>
     <Reference Include="UnityStubs">
       <HintPath>..\..\..\..\UnityStubs.dll</HintPath>

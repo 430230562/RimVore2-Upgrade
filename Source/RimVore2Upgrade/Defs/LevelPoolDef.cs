@@ -15,6 +15,62 @@ namespace RimVore2Upgrade
 
         public int LevelCount => levels?.Count ?? 0;
 
+        private QuirkPoolDef matchingQuirkPool;
+        private bool lookedUpMatchingPool;
+
+        /// <summary>RimVore-2 quirk pool that owns most of this pool's quirks, if any.</summary>
+        public QuirkPoolDef MatchingQuirkPool
+        {
+            get
+            {
+                if (!lookedUpMatchingPool)
+                {
+                    lookedUpMatchingPool = true;
+                    matchingQuirkPool = FindMatchingQuirkPool();
+                }
+                return matchingQuirkPool;
+            }
+        }
+
+        /// <summary>Label preferring the matching quirk pool, so it follows that pool's localization.</summary>
+        public string DisplayLabel
+        {
+            get
+            {
+                QuirkPoolDef pool = MatchingQuirkPool;
+                if (pool != null && !pool.label.NullOrEmpty())
+                    return pool.label.CapitalizeFirst();
+                return label.CapitalizeFirst();
+            }
+        }
+
+        private QuirkPoolDef FindMatchingQuirkPool()
+        {
+            if (levels == null || levels.Count == 0)
+                return null;
+            QuirkDef firstQuirk = null;
+            foreach (LevelEntry level in levels)
+            {
+                if (level?.quirk != null)
+                {
+                    firstQuirk = level.quirk;
+                    break;
+                }
+            }
+            if (firstQuirk == null)
+                return null;
+
+            List<QuirkPoolDef> pools = DefDatabase<QuirkPoolDef>.AllDefsListForReading;
+            if (pools == null || pools.Count == 0)
+                return null;
+            foreach (QuirkPoolDef pool in pools)
+            {
+                if (pool?.quirks != null && pool.quirks.Contains(firstQuirk))
+                    return pool;
+            }
+            return null;
+        }
+
         public LevelEntry EntryAt(int index)
         {
             if (levels == null || index < 0 || index >= levels.Count) return null;

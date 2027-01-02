@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <RV2Upgrade_DigestionStrength.label>消化强度</RV2Upgrade_DigestionStrength.label>
+  <RV2Upgrade_DigestionStrength.description>消化强度怪癖的分级池。升级花费目标等级费用；降级花费 1 升级点。</RV2Upgrade_DigestionStrength.description>
+
+  <RV2Upgrade_DigestionResistance.label>消化抗性</RV2Upgrade_DigestionResistance.label>
+  <RV2Upgrade_DigestionResistance.description>消化抗性怪癖的分级池。升级花费目标等级费用；降级花费 1 升级点。</RV2Upgrade_DigestionResistance.description>
+
+  <RV2Upgrade_GrappleStrength.label>擒抱能力</RV2Upgrade_GrappleStrength.label>
+  <RV2Upgrade_GrappleStrength.description>擒抱能力怪癖的分级池。升级花费目标等级费用；降级花费 1 升级点。</RV2Upgrade_GrappleStrength.description>
+
+  <RV2Upgrade_ItemDamage.label>物品伤害</RV2Upgrade_ItemDamage.label>
+  <RV2Upgrade_ItemDamage.description>物品伤害怪癖的分级池，从完全破坏排到毫无损伤。升级花费目标等级费用；降级花费 1 升级点。</RV2Upgrade_ItemDamage.description>
+
+  <RV2Upgrade_Mobility.label>机动性</RV2Upgrade_Mobility.label>
+  <RV2Upgrade_Mobility.description>机动性怪癖的分级池。升级花费目标等级费用；降级花费 1 升级点。</RV2Upgrade_Mobility.description>
+
+  <RV2Upgrade_NutritionEfficiency.label>营养效率</RV2Upgrade_NutritionEfficiency.label>
+  <RV2Upgrade_NutritionEfficiency.description>捕食者营养效率怪癖的分级池。升级花费目标等级费用；降级花费 1 升级点。</RV2Upgrade_NutritionEfficiency.description>
+
+  <RV2Upgrade_PreyNutrition.label>猎物营养度</RV2Upgrade_PreyNutrition.label>
+  <RV2Upgrade_PreyNutrition.description>猎物营养度怪癖的分级池。升级花费目标等级费用；降级花费 1 升级点。</RV2Upgrade_PreyNutrition.description>
+
+  <RV2Upgrade_Persuasiveness.label>吞噬说服力</RV2Upgrade_Persuasiveness.label>
+  <RV2Upgrade_Persuasiveness.description>吞噬提议说服力怪癖的分级池。升级花费目标等级费用；降级花费 1 升级点。</RV2Upgrade_Persuasiveness.description>
+
+  <RV2Upgrade_StorageCapacity.label>体内容量</RV2Upgrade_StorageCapacity.label>
+  <RV2Upgrade_StorageCapacity.description>体内容量怪癖的分级池。升级花费目标等级费用；降级花费 1 升级点。</RV2Upgrade_StorageCapacity.description>
+
+  <RV2Upgrade_StruggleCapability.label>挣扎能力</RV2Upgrade_StruggleCapability.label>
+  <RV2Upgrade_StruggleCapability.description>增添池。可添加缺少的挣扎能力限制；移除花费 1 升级点。</RV2Upgrade_StruggleCapability.description>
+
+  <RV2Upgrade_StruggleStrength_Prey.label>挣扎强度（猎物）</RV2Upgrade_StruggleStrength_Prey.label>
+  <RV2Upgrade_StruggleStrength_Prey.description>猎物方挣扎强度的分级池。升级花费目标等级费用；降级花费 1 升级点。</RV2Upgrade_StruggleStrength_Prey.description>
+
+  <RV2Upgrade_StruggleStrength_Predator.label>挣扎强度（捕食者）</RV2Upgrade_StruggleStrength_Predator.label>
+  <RV2Upgrade_StruggleStrength_Predator.description>捕食者方挣扎强度的分级池。升级花费目标等级费用；降级花费 1 升级点。</RV2Upgrade_StruggleStrength_Predator.description>
+
+  <RV2Upgrade_SwallowSpeed.label>吞噬速度</RV2Upgrade_SwallowSpeed.label>
+  <RV2Upgrade_SwallowSpeed.description>吞噬速度怪癖的分级池。升级花费目标等级费用；降级花费 1 升级点。</RV2Upgrade_SwallowSpeed.description>
+
+  <RV2Upgrade_InternalTemperature.label>体内温度</RV2Upgrade_InternalTemperature.label>
+  <RV2Upgrade_InternalTemperature.description>体内温度怪癖的平行池。可切换到任意温度；花费为目标等级费用，离常温越远越贵。</RV2Upgrade_InternalTemperature.description>
+
+  <RV2Upgrade_GoalEnablers.label>目标解锁</RV2Upgrade_GoalEnablers.label>
+  <RV2Upgrade_GoalEnablers.description>增添池。可添加缺少的目标 Enabler；删除花费 1 升级点。</RV2Upgrade_GoalEnablers.description>
+
+</LanguageData>

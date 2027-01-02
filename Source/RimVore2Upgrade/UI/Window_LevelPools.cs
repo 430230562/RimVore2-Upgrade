@@ -53,8 +53,10 @@ namespace RimVore2Upgrade
             {
                 var p = pools[i];
                 Rect b = new Rect(inRect.x + (i % 4) * (btnW + 4f), y + (i / 4) * 26f, btnW, 24f);
-                if (Widgets.ButtonText(b, p.LabelCap, active: selectedPool != p || true))
+                if (Widgets.ButtonText(b, p.DisplayLabel, active: selectedPool != p || true))
                     selectedPool = p;
+                if (!p.description.NullOrEmpty())
+                    TooltipHandler.TipRegion(b, p.description);
             }
             y += ((pools.Count - 1) / 4 + 1) * 26f + 8f;
 

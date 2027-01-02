@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "D:\\steam\\steamapps\\common\\RimWorld\\Mods\\RimVore2-Upgrade\\Source\\RimVore2Upgrade\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{E9BD66DF-3A74-038D-9682-62FA22676868}|RimVore2Upgrade.csproj|d:\\steam\\steamapps\\common\\rimworld\\mods\\rimvore2-upgrade\\source\\rimvore2upgrade\\patches\\patch_needfoodmax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9BD66DF-3A74-038D-9682-62FA22676868}|RimVore2Upgrade.csproj|solutionrelative:patches\\patch_needfoodmax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{E9BD66DF-3A74-038D-9682-62FA22676868}|RimVore2Upgrade.csproj|d:\\steam\\steamapps\\common\\rimworld\\mods\\rimvore2-upgrade\\source\\rimvore2upgrade\\rimvore2upgrade.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
       "RelativeMoniker": "D:0:0:{E9BD66DF-3A74-038D-9682-62FA22676868}|RimVore2Upgrade.csproj|solutionrelative:rimvore2upgrade.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     }
@@ -19,6 +23,20 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Patch_NeedFoodMax.cs",
+              "DocumentMoniker": "D:\\steam\\steamapps\\common\\RimWorld\\Mods\\RimVore2-Upgrade\\Source\\RimVore2Upgrade\\Patches\\Patch_NeedFoodMax.cs",
+              "RelativeDocumentMoniker": "Patches\\Patch_NeedFoodMax.cs",
+              "ToolTip": "D:\\steam\\steamapps\\common\\RimWorld\\Mods\\RimVore2-Upgrade\\Source\\RimVore2Upgrade\\Patches\\Patch_NeedFoodMax.cs",
+              "RelativeToolTip": "Patches\\Patch_NeedFoodMax.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-02T07:45:59.403Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "RimVore2Upgrade",
               "DocumentMoniker": "D:\\steam\\steamapps\\common\\RimWorld\\Mods\\RimVore2-Upgrade\\Source\\RimVore2Upgrade\\RimVore2Upgrade.csproj",
               "RelativeDocumentMoniker": "RimVore2Upgrade.csproj",

@@ -269,7 +269,7 @@ namespace RimVore2Upgrade
         {
             Messages.Message(
                 "RV2Upgrade_LevelChanged".Translate(
-                    pawn.LabelShort, pool.label, target.Label,
+                    pawn.LabelShort, pool.DisplayLabel, target.Label,
                     up.ToString("F0"), pot.ToString("F0")),
                 pawn, MessageTypeDefOf.PositiveEvent, historical: false);
         }

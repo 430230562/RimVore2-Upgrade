@@ -7,8 +7,19 @@
   "targets": {
     ".NETCoreApp,Version=v10.0": {
       "RimVore2Upgrade/1.0.0": {
+        "dependencies": {
+          "RimVore2": "1.0.0.0"
+        },
         "runtime": {
           "RimVore2Upgrade.dll": {}
+        }
+      },
+      "RimVore2/1.0.0.0": {
+        "runtime": {
+          "RimVore2.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
         }
       }
     }
@@ -16,6 +27,11 @@
   "libraries": {
     "RimVore2Upgrade/1.0.0": {
       "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "RimVore2/1.0.0.0": {
+      "type": "reference",
       "serviceable": false,
       "sha512": ""
     }
